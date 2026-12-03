@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>교육공무직 공고 모음</title>
+<meta name="description" content="전국 학교·교육청 교육공무직, 계약직 공고를 매일 아침 모아 보여줍니다.">
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #fff; --ink: #1d2433; --sub: #667085; --line: #e4e7ec;
+    --brand: #2f5bea; --new: #e5484d; --warn: #c2410c; --warn-bg: #fff4ed; --closed: #98a2b3;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+  header { background: var(--card); border-bottom: 1px solid var(--line); padding: 18px 16px 14px; }
+  .wrap { max-width: 860px; margin: 0 auto; }
+  h1 { margin: 0; font-size: 20px; }
+  .meta { margin-top: 4px; color: var(--sub); font-size: 13px; }
+  .stats { display: flex; gap: 8px; margin-top: 12px; }
+  .stat { flex: 1; background: var(--bg); border-radius: 10px; padding: 10px 12px; }
+  .stat b { display: block; font-size: 20px; }
+  .stat span { font-size: 12px; color: var(--sub); }
+  .alert { margin-top: 10px; background: var(--warn-bg); color: var(--warn); border-radius: 8px; padding: 8px 12px; font-size: 13px; }
+  .filters { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 12px 16px 8px; }
+  .filters .wrap { display: flex; flex-wrap: wrap; gap: 8px; }
+  select, input[type=search] { height: 38px; border: 1px solid var(--line); border-radius: 8px; padding: 0 10px;
+         font-size: 14px; background: var(--card); color: var(--ink); }
+  input[type=search] { flex: 1 1 180px; }
+  label.chk { display: flex; align-items: center; gap: 4px; font-size: 13px; color: var(--sub); }
+  main { padding: 0 16px 40px; }
+  h2 { font-size: 15px; margin: 18px 0 8px; }
+  h2 small { color: var(--sub); font-weight: normal; }
+  .job { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+         padding: 12px 14px; margin-bottom: 8px; text-decoration: none; color: inherit; }
+  .job:hover { border-color: var(--brand); }
+  .job.closed { opacity: .55; }
+  .row1 { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 6px; }
+  .badge { font-size: 11px; padding: 2px 7px; border-radius: 999px; background: var(--bg); color: var(--sub); }
+  .badge.new { background: var(--new); color: #fff; font-weight: 700; }
+  .badge.tag { background: #eef2ff; color: var(--brand); }
+  .dday { margin-left: auto; font-size: 13px; font-weight: 700; color: var(--brand); }
+  .dday.soon { color: var(--warn); }
+  .dday.end { color: var(--closed); }
+  .title { font-size: 15px; font-weight: 600; line-height: 1.4; }
+  .org { margin-top: 3px; font-size: 13px; color: var(--sub); }
+  .empty { color: var(--sub); text-align: center; padding: 30px 0; }
+  footer { text-align: center; color: var(--sub); font-size: 12px; padding: 0 16px 30px; line-height: 1.6; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>🏫 교육공무직 공고 모음</h1>
+  <div class="meta" id="updated">불러오는 중…</div>
+  <div class="stats">
+    <div class="stat"><b id="sNew">-</b><span>오늘 새로 뜬 공고</span></div>
+    <div class="stat"><b id="sActive">-</b><span>접수 중인 공고</span></div>
+    <div class="stat"><b id="sSoon">-</b><span>3일 안에 마감</span></div>
+  </div>
+  <div id="alerts"></div>
+</div></header>
+
+<div class="filters"><div class="wrap">
+  <select id="fRegion"><option value="">전국</option></select>
+  <select id="fTag"><option value="">전체 직종</option></select>
+  <input type="search" id="fQuery" placeholder="학교명, 지역, 직종 검색">
+  <label class="chk"><input type="checkbox" id="fClosed"> 마감 포함</label>
+</div></div>
+
+<main><div class="wrap">
+  <h2>🆕 오늘 새로 뜬 공고 <small id="cNew"></small></h2>
+  <div id="listNew"></div>
+  <h2>📋 전체 공고 <small id="cAll">마감 임박순</small></h2>
+  <div id="listAll"></div>
+</div></main>
+
+<footer>
+  매일 아침 7시쯤 자동으로 업데이트됩니다.<br>
+  자동 수집이라 빠지거나 잘못 분류된 공고가 있을 수 있어요. <b>지원 전에 꼭 원문 공고를 확인하세요.</b>
+</footer>
+
+<script>
+const REGIONS = ["서울","부산","대구","인천","광주","대전","울산","세종","경기","강원","충북","충남","전북","전남","경북","경남","제주","기타"];
+let DATA = { today: "", jobs: [] };
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+
+function dday(deadline, today) {
+  if (!deadline) return null;
+  return Math.round((new Date(deadline) - new Date(today)) / 86400000);
+}
+
+function card(j) {
+  const d = dday(j.deadline, DATA.today);
+  let dd = '<span class="dday">마감일 확인</span>';
+  if (j.closed) dd = '<span class="dday end">마감</span>';
+  else if (d !== null) dd = `<span class="dday ${d <= 3 ? "soon" : ""}">${d === 0 ? "오늘 마감" : "D-" + d}${d <= 3 ? " ⚠" : ""}</span>`;
+  const isNew = j.first_seen === DATA.today;
+  const period = [j.posted, j.deadline].filter(Boolean).map(x => x.slice(5).replace("-", "/")).join(" ~ ");
+  return `<a class="job ${j.closed ? "closed" : ""}" href="${esc(j.url)}" target="_blank" rel="noopener">
+    <div class="row1">${isNew ? '<span class="badge new">NEW</span>' : ""}
+      <span class="badge tag">${esc(j.tag)}</span><span class="badge">${esc(j.region)}</span>${dd}</div>
+    <div class="title">${esc(j.title)}</div>
+    <div class="org">${esc(j.org)}${period ? " · " + period : ""}</div></a>`;
+}
+
+function render() {
+  const r = fRegion.value, t = fTag.value, q = fQuery.value.trim().toLowerCase(), showClosed = fClosed.checked;
+  const list = DATA.jobs.filter(j =>
+    (!r || j.region === r) && (!t || j.tag === t) && (showClosed || !j.closed) &&
+    (!q || (j.title + " " + j.org + " " + j.region + " " + j.tag).toLowerCase().includes(q)));
+  const fresh = list.filter(j => j.first_seen === DATA.today);
+  listNew.innerHTML = fresh.length ? fresh.map(card).join("") : '<div class="empty">오늘 새로 뜬 공고가 없어요</div>';
+  listAll.innerHTML = list.length ? list.map(card).join("") : '<div class="empty">조건에 맞는 공고가 없어요</div>';
+  cNew.textContent = `${fresh.length}건`;
+  cAll.textContent = `${list.length}건 · 마감 임박순`;
+}
+
+async function init() {
+  try {
+    const [data, status] = await Promise.all([
+      fetch("data.json?t=" + Date.now()).then(r => r.json()),
+      fetch("status.json?t=" + Date.now()).then(r => r.json()).catch(() => null)]);
+    DATA = data;
+    const active = DATA.jobs.filter(j => !j.closed);
+    sNew.textContent = DATA.jobs.filter(j => j.first_seen === DATA.today).length;
+    sActive.textContent = active.length;
+    sSoon.textContent = active.filter(j => { const d = dday(j.deadline, DATA.today); return d !== null && d <= 3; }).length;
+    updated.textContent = status ? `마지막 업데이트: ${status.updated_at}` : `기준일: ${DATA.today}`;
+    if (status) alerts.innerHTML = status.sources.filter(s => !s.ok || (s.notes || []).length)
+      .map(s => `<div class="alert">⚠ ${esc(s.name)}: ${esc(s.ok ? s.notes.join(", ") : "오늘 수집 실패 (어제까지의 공고만 표시 중)")}</div>`).join("");
+
+    const regions = REGIONS.filter(x => DATA.jobs.some(j => j.region === x));
+    fRegion.innerHTML += regions.map(x => `<option>${x}</option>`).join("");
+    const tags = [...new Set(DATA.jobs.map(j => j.tag))].sort();
+    fTag.innerHTML += tags.map(x => `<option>${esc(x)}</option>`).join("");
+
+    const p = new URLSearchParams(location.search);  // 예: ?region=경북&tag=교무실무사
+    if (p.get("region")) fRegion.value = p.get("region");
+    if (p.get("tag")) fTag.value = p.get("tag");
+  } catch (e) {
+    updated.textContent = "데이터를 불러오지 못했어요. 잠시 후 새로고침해 주세요.";
+  }
+  render();
+}
+
+[fRegion, fTag, fClosed].forEach(el => el.addEventListener("change", render));
+fQuery.addEventListener("input", render);
+init();
+</script>
+</body>
+</html>
