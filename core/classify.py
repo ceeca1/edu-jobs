@@ -41,11 +41,11 @@ def classify(item, cfg):
     """관련 공고면 태그를 붙여 돌려주고, 아니면 None."""
     title, org = item.get("title", ""), item.get("org", "")
     t_title = _compact(title)
-    both = _compact(org + " " + title)
+    t_org = _compact(org)
 
     if any(_compact(x) in t_title for x in cfg["exclude"]):
         return None
-    if not any(_compact(m) in both for m in cfg["edu_markers"]):
+    if not any(_compact(m) in t_org for m in cfg["org_markers"]):
         return None
 
     tag = None
