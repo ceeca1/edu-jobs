@@ -1,0 +1,4 @@
+OK   200        99자  w24_basic  {}
+OK   200        99자  w24_school  {'keyword': '학교'}
+OK   200        99자  w24_gb  {'region': '47000', 'keyword': '학교'}
+FAIL ConnectTimeout: HTTPSConnectionPool(host='openapi.work.go.kr', port=443): Max retries exceeded with url: /opi/opi/opia/wantedApi.do?authKey=***KEY***&callTp=L&returnT  legacy_basic
