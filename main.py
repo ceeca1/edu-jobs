@@ -62,6 +62,14 @@ def main():
         if classify(jobs[key], cfg) is None:
             del jobs[key]
 
+    # 이미 저장된 재공고 중복 정리: 같은 공고면 가장 최근 게시본만 남김
+    latest = {}
+    for key, j in sorted(jobs.items(), key=lambda kv: kv[1].get("posted") or ""):
+        nk = norm_key(j)
+        if nk in latest:
+            del jobs[latest[nk]]
+        latest[nk] = key
+
     statuses, failed = [], 0
     for name, module in SCRAPERS.items():
         if not cfg["sources"].get(name):
@@ -88,8 +96,12 @@ def main():
                 jobs[key].update(item)
                 continue
             other = existing_norm.get(norm_key(item))
-            if other and jobs[other]["source"] != item["source"]:
-                continue  # 다른 사이트에 이미 있는 같은 공고
+            if other and other in jobs:
+                if jobs[other]["source"] != item["source"]:
+                    continue  # 다른 사이트에 이미 있는 같은 공고
+                if (item.get("posted") or "") <= (jobs[other].get("posted") or ""):
+                    continue  # 더 오래된 게시본
+                del jobs[other]  # 재공고: 예전 것을 지우고 새 공고로 교체
             item["first_seen"] = today
             jobs[key] = item
             existing_norm[norm_key(item)] = key
