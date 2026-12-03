@@ -1,0 +1,10 @@
+OK   200    179117자  gbe_recruit  ->  https://www.gbe.kr/main/na/ntt/selectNttList.do?mi=3626&bbsId=1887
+OK   200    178014자  gbe_edu_staff  ->  https://www.gbe.kr/main/na/ntt/selectNttList.do?mi=3636&bbsId=1890
+OK   200    120751자  gbe_exam  ->  https://www.gbe.kr/main/na/ntt/selectNttList.do?mi=3538&bbsId=1882
+OK   200     29683자  gbe_job_main  ->  https://www.gbe.kr/job/main.do
+FAIL ConnectTimeout: HTTPSConnectionPool(host='www.gbe.kr', port=443): Max retries exceeded with url: /ad/main.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www  gbe_andong_main
+OK   200        57자  dge_main  ->  https://www.dge.go.kr/main/sso/index.do
+FAIL SSLError: HTTPSConnectionPool(host='www.use.go.kr', port=443): Max retries exceeded with url: /use/main.do (Caused by SSLError(SSLCertVerificationError(1, '[SSL  use_main_www
+FAIL SSLError: HTTPSConnectionPool(host='use.go.kr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_V  use_main_http
+FAIL SSLError: HTTPSConnectionPool(host='www.use.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL:  use_robots
+OK   200    533056자  work24_search  ->  https://www.work24.go.kr/wk/a/b/1200/retriveDtlEmpSrchList.do?keyword=%ED%95%99%EA%B5%90&region=47000

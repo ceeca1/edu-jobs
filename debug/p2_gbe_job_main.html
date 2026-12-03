@@ -1,0 +1,1075 @@
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="ko">
+
+    
+    
+
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0">
+	<title>경상북도교육청 온라인채용시스템</title>
+	<meta name="keywords" content="경상북도교육청 온라인채용시스템">
+	<meta name="description" content="경상북도교육청 온라인채용시스템 누리집에 오신 것을 환영합니다.">
+	<meta name="referrer" content="strict-origin-when-cross-origin" />
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="경상북도교육청 온라인채용시스템">
+	<meta property="og:description" content="경상북도교육청 온라인채용시스템 누리집에 오신 것을 환영합니다.">
+	<meta property="og:url" content="https://www.gbe.kr/job/main.do">		
+	<link rel="canonical" href="https://www.gbe.kr/job/main.do">		
+	<link rel="shortcut icon" href="https://www.gbe.kr/images/web/job/favicon.ico">		
+	
+	<!-- 공통 CSS -->
+	<link rel="stylesheet" href="/css/com/gbe_v3/layout2025.css" media="all">
+	<link rel="stylesheet" href="/css/com/con_com/webfont.css" media="all">
+	<link rel="stylesheet" href="/css/com/jquery/jquery-ui.min.css" media="all">
+	<link rel="stylesheet" href="/css/com/jquery/jquery-confirm.min.css" media="all">
+	
+	
+	
+		<!-- 레이아웃 커스텀 CSS -->
+		<link rel="stylesheet" href="/css/web/job/job_layout.css" media="all">
+	
+	
+	<!-- [P] 서브페이지인 경우에만 생성되는 조건식 -->
+	
+	
+	
+	
+	<!-- [P] 메인페이지인 경우에만 생성되는 조건식 -->
+	
+		<link rel="stylesheet" href="/css/web/job/main.css" media="all">
+		<link rel="stylesheet" href="/css/web/job/main_widget.css?version=1.1" media="all">
+		<link rel="stylesheet" href="/css/com/gbe_v3/up_pop2025.css" media="all">	
+		<link rel="stylesheet" href="/css/com/gbe_v3/popupList.css" media="all">
+		
+	
+	<!--[if lt IE 9]>
+	<script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+	<script src="https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js"></script>
+	<![endif]-->
+		
+	<!-- 공통파일 js -->
+   <script type="text/javascript" src="/js/gbe/html5shiv.js"></script>
+	<script type="text/javascript" src="/js/gbe/jquery.min.js"></script>
+	<script type="text/javascript" src="/js/gbe/jquery-ui.min.js"></script>
+	<script type="text/javascript" src="/js/gbe/jquery.form.min.js"></script>
+	<script type="text/javascript" src="/js/gbe/form.js"></script>
+	<script type="text/javascript" src="/js/gbe/common.js"></script>
+	<script type="text/javascript" src="/js/gbe/modernizr-2.6.2.min.js"></script>
+	<script type="text/javascript" src="/js/gbe/plugins.js"></script>
+	<script type="text/javascript" src="/js/gbe/slick.min.js"></script>
+	<script type="text/javascript" src="/js/gbe/sub_cnt.js"></script>
+	<script type="text/javascript" src="/js/gbe/wauto.js"></script>
+	<script type="text/javascript" src="/js/gbe/sub.js"></script>
+	
+	<script type="text/javascript" src="/js/jquery-confirm.min.js"></script>
+	<script type="text/javascript" src="/js/jquery.bpopup.min.js"></script>
+	
+	<!-- [P] 메인 상단팝업 js -->
+	
+		<script src="/js/gbe/jquery.bxslider.js"></script>
+	    <script src="/js/gbe/up_pop.js"></script>
+	
+
+	<!-- 레이아웃 js -->
+	<script type="text/javascript" src="/js/web/job/layout.js"></script>
+	<script type="text/javascript" src="/js/web/job/main.js"></script>
+</head> 
+
+<body>
+    <!-- 바로가기 -->
+    <div id="skipArea">
+    	<a href="#gnb">메인메뉴 바로가기</a> 
+    	<a href="#container">본문으로 바로가기</a> </div>
+    <!-- //바로가기 -->
+    <div id="shadow_device"></div>
+    <div id="wrap" class="usePopup">
+        <!-- 상단 팝업 -->
+        
+
+
+<!-- 슬라이드팝업 관련  -->
+<link rel="stylesheet" href="/css/con_com2/slide_popup.css" media="all">
+
+
+
+
+
+<script type="text/javascript" src="/js/gbe/slide_popup.js"></script>
+<!-- 슬라이드팝업 관련  -->
+		
+<script>
+
+
+//쿠키설정 조회
+$(document).ready(function() {
+	var usePopYN = getCookie("popCookiejob");
+	
+	if(usePopYN == 'hide'){
+		$(".up_pop").hide();
+		$(".popBtn ").remove();
+	}
+});
+
+$(document).on("click",".pop_close",function(){
+	if (!confirm("상단팝업을 오늘 하루 열지 않기를 하시겠습니까?")){
+		return;
+	}
+	
+	var popValue = $(this).attr("data-seq");
+	var cookieNM = "popCookie"+popValue;
+	
+	setCookie(cookieNM, "hide");
+	
+	$(".up_pop").hide();
+	$(".popBtn ").remove();
+});
+
+
+</script>
+
+
+
+        <!-- //상단 팝업 -->
+
+        <!-- 슬라이드 팝업 -->
+        
+
+
+ 
+
+        <input type="hidden" class="hdController" id="steamHeader" value="Y" />
+        <!-- 슬라이드 팝업 -->
+
+        <!-- header  -->
+        
+            
+            
+        
+
+
+
+
+<header id="header">
+	<div class="header_wrap">
+
+		<div class="header_top">
+			
+				<a href="https://www.gbe.kr/main/main.do" class="gbe_link">
+					<i class="ri-home-4-line" aria-hidden="true"></i>경상북도교육청
+				</a>
+			
+				<div class="topUtil ">
+			    	<ul class="util">
+			        	
+			               <li class="util_menu"><a href="/job/lo/login/loginPage.do">로그인</a></li>
+			            
+			            
+			            <li class="util_menu"><a href="/job/sitemap.do?mi=20752">사이트맵</a></li>
+			            <li>
+			            	<div class="fs_control">
+			                  <a href="javascript:zoomIn();" title="글자확대" class="plus">글자확대</a>
+			                  <a href="">새로고침</a>
+			                  <a href="javascript:zoomOut();" title="글자축소" class="minus">글자축소</a>
+			            	</div>
+			            </li>
+			    	</ul>
+				</div>
+		   	</div>
+             
+             <h1>
+         <a href="/job/main.do">
+            
+               <img src="/images/web/job/main/logo.png" alt="경상북도안동교육지원청">
+            
+            
+         </a>
+      </h1>
+
+           <div class="totalSearch">
+				<form name="siteSearchForm" id="searchForm" method="get" action="/search/search.do" class="clearfix" onsubmit="return searchGo(this)" target="_blank">
+					<input type="hidden" name="sysid" value="job">
+					<input type="hidden" name="sysnm" value="경상북도교육청 온라인채용시스템">
+					<input type="text" placeholder="검색어를 입력해주세요" id="topSearch_1" name="query" title="검색어를 입력해주세요">
+					<input type="hidden" name="searchType" id="searchType2" value="total" />
+					<button title="통합검색 버튼"><i class="xi-search" aria-hidden="true"></i></button>
+				</form>
+			</div>
+	
+			<!-- 
+             <div class="weather_info">
+                 <ul>
+                     <li><img src="images/com/gbe_v3/weather_icon_b_01.png" alt="맑음"></li>
+                     <li class="date">
+                         <span><strong>10</strong>℃</span>
+                         <span>02월 04일</span>
+                     </li>
+                     <li>
+                         <span class="step3">미세먼지<img src="/images/com/gbe_v3/weather_icon_s_03.png" alt="보통"><em>보통</em></span>
+                         <span class="step2">초미세먼지<img src="/images/com/gbe_v3/weather_icon_s_02.png" alt="좋음"><em>좋음</em></span>
+                     </li>
+                 </ul>
+             </div>
+		  -->
+		
+		 <a href="javascript:;" class="popBtn  hidden ">팝업보기</a>
+	      <!-- //팝업영역 열기/닫기 버튼 -->
+		
+	      <!-- moblie button-->
+	      <a href="" class="mBtn mNav" id="mNavOpen" title="모바일메뉴 열기"><i class="xi-bars" aria-hidden="true"></i></a>
+	      <a href="" class="mBtn mSearch" id="mSearchOpen" title="모바일검색 열기"><i class="xi-search"
+	            aria-hidden="true"></i></a>
+	      <!-- //moblie button-->
+	   </div>
+   
+         <!-- NAV : fullDown / oneDown / oneFull -->
+        <div id="nav" class="oneFull">
+
+		<div id="gnb">
+			<!--START-->
+			
+			
+			<div class="depth01">
+				<ul>
+					<li><a href="/job/na/ntt/selectNttList.do?mi=23079&bbsId=6389"    title="소개"><span>소개</span></a>
+						<div class="depth02">
+						<div class="depth02_tit">
+							<strong>소개</strong>
+						</div>
+						<ul>
+							<li><a href="/job/na/ntt/selectNttList.do?mi=23079&bbsId=6389"  ><span>공지사항</span></a></li>
+							<li><a href="/job/na/ntt/selectNttList.do?mi=23080&bbsId=6388"  ><span>자주 물어보는질문</span></a></li>
+							<li><a href="javascript:;"    title="이용방법"><span>이용방법</span></a>
+								<div class="depth03">
+								<ul>
+									<li><a href="/job/cm/cntnts/cntntsView.do?mi=23505&cntntsId=9393"    title="구직자"><span>구직자</span></a></li>
+									<li><a href="/job/cm/cntnts/cntntsView.do?mi=23506&cntntsId=9540"    title="채용담당자"><span>채용담당자</span></a></li>
+								</ul>
+								</div>
+							</li>
+						</ul>
+						</div>
+					</li>
+					<li><a href="/job/em/jbPstng/jbPstngView.do?mi=23083"    title="채용정보"><span>채용정보</span></a>
+						<div class="depth02">
+						<div class="depth02_tit">
+							<strong>채용정보</strong>
+						</div>
+						<ul>
+							<li><a href="/job/em/jbPstng/jbPstngView.do?mi=23083"  ><span>채용공고</span></a></li>
+							<li><a href="/job/em/view/emOpenAplcntDocList.do?mi=23084"  ><span>오픈지원서</span></a></li>
+						</ul>
+						</div>
+					</li>
+					<li><a href="/job/em/jbPstng/selectPstngListView.do?mi=23086"    title="채용관리"><span>채용관리</span></a>
+						<div class="depth02">
+						<div class="depth02_tit">
+							<strong>채용관리</strong>
+						</div>
+						<ul>
+							<li><a href="/job/em/jbPstng/selectPstngListView.do?mi=23086"  ><span>채용공고관리</span></a></li>
+							<li><a href="/job/em/score/selectPstngListView.do?mi=23087"  ><span>평가관리</span></a></li>
+						</ul>
+						</div>
+					</li>
+					<li><a href="/job/em/view/emAplcntDocList.do?mi=23089"    title="마이페이지"><span>마이페이지</span></a>
+						<div class="depth02">
+						<div class="depth02_tit">
+							<strong>마이페이지</strong>
+						</div>
+						<ul>
+							<li><a href="/job/em/view/emAplcntDocList.do?mi=23089"  ><span>지원서관리</span></a></li>
+							<li><a href="/job/em/jbPstng/jbPstngApplyListView.do?mi=23090"  ><span>나의공고지원현황</span></a></li>
+							<li><a href="javascript:;"    title="관리자 페이지"><span>관리자 페이지</span></a>
+								<div class="depth03">
+								<ul>
+									<li><a href="/job/em/jbPstng/selectEvlGrpList.do?mi=24234"    title="평가단 관리"><span>평가단 관리</span></a></li>
+									<li><a href="/job/em/jbPstng/selectCnsgnPstngList.do?mi=24233"    title="채용공고관리"><span>채용공고관리</span></a></li>
+									<li><a href="/job/em/score/selectScorePblancList.do?mi=24235"    title="평가관리"><span>평가관리</span></a></li>
+								</ul>
+								</div>
+							</li>
+						</ul>
+						</div>
+					</li>
+				</ul>
+			</div>
+			<!--END-->
+		</div>
+	</div>
+	
+	<!-- moblie Search-->
+		<div id="mSearch">
+			<form name="searchMForm" id="searchMForm" method="get" action="/search/search.do" class="clearfix" onsubmit="return searchGo(this)" target="_blank">
+				<div class="inner">
+					<input type="hidden" name="sysid" value="job">
+					<input type="hidden" name="sysnm" value="경상북도교육청 온라인채용시스템">
+					<input type="search" name="query" id="total_search" class="inputText" title="검색어를 입력하세요" placeholder="검색어를 입력하세요">
+					<input type="hidden" name="searchType" id="searchType2" value="total"/>
+					<button type="button" class="btnSearch" id="searchTextMBtn" title="모바일 통합검색 버튼"><i class="xi-search" aria-hidden="true"></i></button>
+				</div>
+				<button type="button"class="btnClose"><i class="xi-close" aria-hidden="true"></i><em class="hid">모바일 통합검색 닫기</em></button>
+			</form>
+		</div>
+		<!-- //moblie Search-->
+	</header>
+	<!-- //header -->	
+
+<!-- moblie NAV -->
+<div id="mNav">
+	<h4><img src="/images/web/job/main/logo.png" alt=""></h4>
+	<div class="snb"></div>
+	<nav id="mgnb"></nav>
+	<p><a href="" id="mNavClose" title="모바일 메뉴 닫기"><i class="xi-close" aria-hidden="true"></i></a></p>
+</div>
+<!-- //moblie NAV-->
+
+        <!-- //header  -->
+
+        <!-- container -->
+        <!-- <a href="#" name="container" title="메인콘텐츠 바로가기" class="hid"></a> -->
+        <div id="container">
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	
+<script>
+$(function () {
+	//리스트 팝업 : 보기, 취소
+	$(".viewPopListBtn").click(function(){
+		var btnTy = $(this).attr("id");
+		
+		if ( btnTy == "close" ) {
+				//팝업 목록 닫기
+				$(".pop_header").hide();	
+			
+		} else {
+			
+			$("#listPopup").dialog({
+			    autoOpen: true,
+			    modal: false,
+			    resizeable : false,
+			    title: "경상북도교육청 온라인채용시스템 팝업 목록",
+			    width: 380,
+			    height: 350,
+			    show:{
+			  		effect:"blind",
+			  		duration: 100
+			    },
+			    hide:{
+			   	 	effect:"blind",
+			   	 	duration: 100
+			    },						    
+			    position: {my:'left+50 top+50', at: 'left top' }
+			}).dialog('open');	
+			
+		}
+		
+	});
+	
+	//리스트 팝업 : 팝업 보기 
+	$(".viewPopupBtn").click(function(){
+		var popupSn = $(this).attr("data-seq");
+		var popupTitle = $(this).attr("title"); 
+		var popupWidth = $("#popupData"+popupSn).attr("data-width");
+		var popupHeight = $("#popupData"+popupSn).attr("data-height");
+		var popupWidthLc = $("#popupData"+popupSn).attr("data-widthLc");
+		var popupHeightLc = $("#popupData"+popupSn).attr("data-heightLc");
+		var popupFileId = $("#popupData"+popupSn).attr("data-fileId");
+		var popupFileList = $("#popupData"+popupSn).attr("data-fileList");
+		
+		
+		var fileHeight = "";
+		if( popupFileId != "" && popupFileList != "" ) {
+			fileHeight = popupFileList.split("},").length;
+			popupHeight = parseInt(popupHeight) + parseInt(fileHeight)*20;
+			popupWidth = parseInt(popupWidth) + parseInt(fileHeight)*5;
+			
+		}
+			$("#popupNormal"+popupSn).dialog({
+			    autoOpen: true,
+			    modal: false,
+			    resizeable : false,
+			    title: popupTitle,
+			    width: popupWidth,
+			    height: popupHeight,
+			    show:{
+			  		effect:"blind",
+			  		duration: 100
+			    },
+			    hide:{
+			   	 	effect:"blind",
+			   	 	duration: 100
+			    },						    
+			    position: {my:'left+'+popupWidthLc+' top+'+popupHeightLc+'', at: 'left top'}
+			}).dialog('open');	
+		
+	});
+});
+	
+$(document).ready(function(){
+	// 리스트 팝업 호출 여부	
+	var popCallAt = "";
+	
+	// 팝업 호출 : 기본 창 팝업
+	if ( popCallAt == "" ) {
+		
+		var sysId = 'job';
+			
+		var width = $(window).width();
+		var height = $(window).height();
+		
+		
+		
+			
+			
+		
+		
+	}
+});
+
+//팝업리스트
+function popUpListViewCall(){
+	var width = $(window).width();
+	var height = $(window).height();
+	
+	
+	  
+	
+	
+	//팝업 사이즈 조정(모바일시)
+	var popWidth = '600';
+	var popHeight = 'auto';
+	
+	if(width < popWidth){
+		popWidth = width;
+	}
+	
+	if(height < popHeight){
+		popHeight = height;
+	}
+	
+	var popupWidthLc = 100;
+	var popupheightLc = 185;
+	
+	var usePopYN = getCookie("popCookiePopUpList_job");
+	if(usePopYN != "hide") {
+		$("#popUpList").dialog({
+		    autoOpen: true,
+		    modal: false,
+		    resizeable : false,
+		    title: "팝업리스트",
+		    width: popWidth,
+		    height: popHeight,
+		    show:{
+		  		effect:"blind",
+		  		duration: 100
+		    },
+		    hide:{
+		   	 	effect:"blind",
+		   	 	duration: 100
+		    },						    
+		    position: {my:'left+'+popupWidthLc+' top+'+popupheightLc+'', at: 'left top' }
+		}).dialog('open');		
+	}
+}
+
+//팝업리스트 상세보기
+function popUpListCall(sysId, popupSn){
+
+	$.ajax({
+		type : "POST",
+		datatype : "json",
+		data : {
+			sysId : sysId,
+			popupSn : popupSn
+		},
+		url : "/"+sysId+"/ap/pm/view/selectPopUpListInfo.do",
+		success : function(result){
+			var result = JSON.parse(result);
+						
+			//조회된 기관 리스트 추가		 		
+			if ( result.resultAt == 'Y'){
+				
+				var popUpListInfo = result.popUpListInfo
+				var width = $(window).width();
+				var height = $(window).height();
+				
+				
+				var popWidth = parseInt(popUpListInfo.popupWidth) + 30;
+				var popHeight = parseInt(popUpListInfo.popupHeight) + 100;
+				if(popUpListInfo.atchmnflId != null && popUpListInfo.atchFileList != null){
+					var fileCnt = popUpListInfo.atchFileList.length;
+					var fileHeight = fileCnt*20;
+					popHeight = popHeight + fileHeight;
+				}
+				
+				//팝업 사이즈 조정(모바일시)
+				if(width < popWidth){
+					popWidth = width;
+				}
+				
+				if(height < popHeight){
+					popHeight = height;
+				}
+				
+				var popupWidthLc = parseInt(popUpListInfo.widthLc);
+				var popupheightLc = parseInt(popUpListInfo.heightLc);
+				popHeight = "auto";
+				var usePopYN = getCookie("popCookie"+popUpListInfo.popupInsttSn);
+				if(usePopYN != "hide") {
+					$("#"+"popupNormal"+popUpListInfo.popupInsttSn).dialog({
+					    autoOpen: true,
+					    modal: false,
+					    resizeable : false,
+					    title: popUpListInfo.popupTitle,
+					    width: popWidth,
+					    height: popHeight,
+					    show:{
+					  		effect:"blind",
+					  		duration: 100
+					    },
+					    hide:{
+					   	 	effect:"blind",
+					   	 	duration: 100
+					    },						    
+					    position: {my:'left+'+popupWidthLc+' top+'+popupheightLc+'', at: 'left top' }
+					}).dialog('open');		
+				}
+					
+			} else {
+				alert("오류가 발생하였습니다.\n관리자에게 문의하세요.");	
+			}
+		},
+		error : function(data) {   
+			alert("오류가 발생하였습니다.\n관리자에게 문의하세요.");
+		}
+	});
+	
+}
+
+
+</script>	
+	
+
+
+<!-- 컨테이너 -->
+<div id="container">
+
+	<div class="MC_wrap1">
+		<div class="container">
+			<div class="MC_box1">
+				<!-- 최신채용정보 -->
+				<div class="job_pst">
+					<div class="tit_wrap">
+						<h2 class="heading">최신채용정보</h2>
+						<div class="titTab">
+							<ul>
+								<li><a href="#jobPst1" class="current" title="선택됨"><span>전체 공고</span></a></li>
+								<li><a href="#jobPst2"><span>마감 임박</span></a></li>
+							</ul>
+						</div>
+					</div>
+					<div class="tabWrap">
+						<!-- 전체 공고 -->
+						<div class="list_box on" id="jobPst1">
+							
+								
+									<div class="slider jobPstSlide">
+										
+											<div class="item">
+												<a
+													href="/job/em/jbPstng/jbPstngInfoView.do?mi=23083&pblancSeq=250">
+													<div class="card_header">
+														<p class="locat">영주</p>
+														<p class="d_day col_blue"
+															data-enddate="2027-02-04 16:30:00.0"></p>
+														<p class="tit">영주여자중학교 계약제교원 채용 공고</p>
+													</div>
+													<div class="card_footer">
+														<span class="tag">
+														    <i class="ri-map-pin-line" aria-hidden="true"></i>
+														    영주여자중학교
+														</span>
+														<span class="tag"> <i class="ri-briefcase-line" 
+															aria-hidden="true"></i> 계약제교원
+														</span>
+														 <span class="tag"> <i class="ri-timer-2-line"
+															aria-hidden="true"></i> 2026-11-25
+														</span>
+													</div>
+												</a>
+											</div>
+										
+									</div>
+
+									<!-- 데이터 있을 때만 ctrl 보이게 -->
+									<div class="ctrl">
+										<a href="#" class="prev" title="전체 공고 이전">
+											<i class="xi-angle-left-min" aria-hidden="true"></i></a> <a href="#" class="next" title="전체 공고 다음">
+											<i class="xi-angle-right-min" aria-hidden="true"></i></a>
+									</div>
+								
+
+								
+							
+						</div>
+
+						<!-- 마감 임박 -->
+						<div class="list_box" id="jobPst2">
+							
+								
+								
+									<div class="no_data_wrap">
+										<p class="no_data">채용공고가 없습니다.</p>
+									</div>
+								
+							
+						</div>
+					</div>
+
+				</div>
+			</div>
+			<div class="MC_box2">
+				<!-- 최신채용정보 -->
+				<div class="job_stus">
+					<div class="tit_wrap">
+						<h2 class="heading">채용공고 현황</h2>
+						<span>실시간 채용 현황을<br> 한눈에 확인하세요.
+						</span>
+					</div>
+					<div class="list">
+						<div class="num_box">
+							<div class="data">
+								<p class="icon">
+									<img src="/images/web/job/main/job_stus_img01.png" alt="">
+								</p>
+								<p class="tit">
+									오늘의 <em>채용공고</em>
+								</p>
+								<p class="num">
+									<em>0</em>건
+								</p>
+							</div>
+							<div class="data">
+								<p class="icon">
+									<img src="/images/web/job/main/job_stus_img02.png" alt="">
+								</p>
+								<p class="tit">
+									진행중인 <em>채용공고</em>
+								</p>
+								<p class="num">
+									<em>0</em>건
+								</p>
+							</div>
+						</div>
+						<div class="link_box">
+							<div class="data">
+								<a href=/job/em/jbPstng/insertJbPstngPageView.do?mi=23086>
+									<p class="tit">
+										<em>채용 공고 등록</em><i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+									</p> <span>필요한 공고를<br> 간편하게 등록하세요
+								</span>
+								</a>
+							</div>
+							<div class="data">
+								<a href="/job/em/view/emAplcntDocReqstPage.do?mi=23089">
+									<p class="tit">
+										<em>지원서 작성</em><i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+									</p>
+									<span>당신의 도전,<br>첫 단계를 시작하세요. </span>
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+				<!-- //최신채용정보 -->
+			</div>
+			<div class="MC_box3">
+				<!-- 나에게 맞는 채용공고 -->
+				<div class="job_me">
+					<h2 class="heading">나에게 맞는 채용공고</h2>
+
+					<div class="list_box">
+						<!-- 계약제 교원 -->
+						<dl>
+							<dt>계약제 교원</dt>
+							<dd>
+								
+									
+										<ul>
+											
+												
+													<li>
+													    <a href="/job/em/jbPstng/jbPstngView.do?mi=23083&amp;selectedJobDepth1=1&amp;selectedJobDepth2=37" >
+													        <p class="icon">
+													            <img src="/upload//main/ctgry/img_96afv2efb=f3vb6=45v45=8ev68=78c5v1a6dv982e_v7834.png"
+													                onerror="this.src='/images/web/job/main/job_me_img01.png';"
+													                alt="초등">
+													        </p>
+													        <p class="txt">초등</p>
+													    </a>
+													</li>
+												
+											
+												
+													<li>
+													    <a href="/job/em/jbPstng/jbPstngView.do?mi=23083&amp;selectedJobDepth1=1&amp;selectedJobDepth2=38" >
+													        <p class="icon">
+													            <img src="/upload//main/ctgry/img_1e79v5b14=4cvf9=49v9d=b6v6a=333dv0193vb0ad_v3757.png"
+													                onerror="this.src='/images/web/job/main/job_me_img02.png';"
+													                alt="중등보통">
+													        </p>
+													        <p class="txt">중등보통</p>
+													    </a>
+													</li>
+												
+											
+												
+											
+										</ul>
+									
+									
+								
+							</dd>
+						</dl>
+						<!-- 기타 분야  -->
+						<dl>
+							<dt>기타 분야</dt>
+							<dd>
+								
+									
+										<ul>
+											
+												
+											
+												
+											
+												
+													<li>
+													    <a href="/job/em/jbPstng/jbPstngView.do?mi=23083&amp;selectedJobDepth1=5" >
+													        <p class="icon">
+													            <img src="/upload//main/ctgry/img_e543veb4e=31v54=4dved=8bv97=d308v319eve524_v7393.png"
+													                onerror="this.src='/images/web/job/main/job_me_img03.png';"
+													                alt="영양사">
+													        </p>
+													        <p class="txt">영양사</p>
+													    </a>
+													</li>
+												
+											
+										</ul>
+									
+									
+								
+							</dd>
+						</dl>
+					</div>
+					<div class="link_box">
+						
+							
+								<ul>
+									
+										<li>
+											<a href="/job/na/ntt/selectNttList.do?mi=23079&amp;bbsId=6389"
+												>
+													<p class="icon">
+														<img src="/upload//main/ctgry/img_56e4v1864=87v86=48vce=92v58=7f22v08dfv7ae3_v5309.png"
+															onerror="this.src='/images/web/job/main/job_me_link_img01.png';" alt="온라인채용시스템 공지사항">
+													</p>
+													<p class="txt">
+														<em>온라인채용시스템 공지사항</em> <i class="ri-arrow-right-line" aria-hidden="true"></i>
+													</p>
+											</a>
+										</li>
+									
+										<li>
+											<a href="/job/na/ntt/selectNttList.do?mi=23080&amp;bbsId=6388"
+												>
+													<p class="icon">
+														<img src="/upload//main/ctgry/img_6affvc223=74v91=48v11=b5v63=e849v3440vb703_v16.png"
+															onerror="this.src='/images/web/job/main/job_me_link_img02.png';" alt="자주 물어보는질문">
+													</p>
+													<p class="txt">
+														<em>자주 물어보는질문</em> <i class="ri-arrow-right-line" aria-hidden="true"></i>
+													</p>
+											</a>
+										</li>
+									
+										<li>
+											<a href="/job/cm/cntnts/cntntsView.do?mi=23081&amp;cntntsId=9393"
+												>
+													<p class="icon">
+														<img src="/upload//main/ctgry/img_1299vd644=0fv92=42v3c=92v5d=f45dv6f9dv25e4_v6130.png"
+															onerror="this.src='/images/web/job/main/job_me_link_img03.png';" alt="온라인채용시스템 이용방법">
+													</p>
+													<p class="txt">
+														<em>온라인채용시스템 이용방법</em> <i class="ri-arrow-right-line" aria-hidden="true"></i>
+													</p>
+											</a>
+										</li>
+									
+								</ul>
+							
+							
+						
+					</div>
+				</div>
+				<!-- //나에게 맞는 채용공고 -->
+			</div>
+		</div>
+	</div>
+	<div class="MC_wrap2">
+		<div class="container">
+			<div class="MC_box4">
+				<!-- 새로운 채용공고 -->
+				<div class="job_new">
+					<h2 class="heading">새로운 채용공고</h2>
+
+					<!-- 기간제 ㄱ 교원 -->
+					<div class="list_box">
+						<p class="head_tit">계약제 교원</p>
+						
+							
+								<ul>
+									
+										<li>
+											<a href="/job/em/jbPstng/jbPstngInfoView.do?mi=23083&pblancSeq=250">
+												<p class="d_day col_blue" data-enddate="2027-02-04 16:30:00.0"></p>
+												<div class="card">
+													<p class="locat">영주</p>
+													<p class="tit">영주여자중학교 계약제교원 채용 공고</p>
+													<div class="tags">
+														<span class="tag">
+														    <i class="ri-map-pin-line" aria-hidden="true"></i>
+														    영주여자중학교
+														</span>
+														<span class="tag"> <i class="ri-briefcase-line" 
+															aria-hidden="true"></i> 계약제교원
+														</span> 
+														 <span> <i class="ri-timer-2-line"></i> 2026-11-25
+														</span>
+													</div>
+												</div>
+										</a></li>
+									
+								</ul>
+							
+							
+						
+
+						<a href="/job/em/jbPstng/jbPstngView.do?mi=23083&selectedTab=jobTab&selectedJobDepth1=1" class="btn_more"> <i class="ri-add-line"></i> <span
+							class="hid">기간제 근로자 더보기</span>
+						</a>
+					</div>
+
+					<!-- 기간제 근로자 -->
+					<div class="list_box">
+						<p class="head_tit">기타 분야</p>
+						
+							
+							
+								<p class="no_data">채용공고가 없습니다.</p>
+							
+						
+						<a href="/job/em/jbPstng/jbPstngView.do?mi=23083&selectedTab=jobTab" class="btn_more"> 
+							<i class="ri-add-line"></i> 
+							<span class="hid">기타분야 더보기</span>
+						</a>
+					</div>
+				</div>
+				<!-- //새로운 채용공고 -->
+			</div>
+		</div>
+	</div>
+	<!-- 배너존 -->
+	<div class="banner_zone">
+		<div class="container">
+			<p class="btn arwShow">
+				<a href="#bannerPrev" class="prev" title="배너 이전">
+					<i class="xi-angle-left-min" aria-hidden="true"></i>
+				</a> 
+				 <a href="#bannerStop" class="stop" title="배너 정지">
+				 	<i class="xi-pause" aria-hidden="true"></i></a> <a href="#bannerStop" class="play" title="배너 재생"><i class="xi-play" aria-hidden="true"></i>
+				 </a> 
+				 <a href="#bannerNext" class="next" title="배너 다음"><i class="xi-angle-right-min" aria-hidden="true"></i></a>
+				<a href="/job/ap/ba/view/selectBannerList.do" class="list dialogAllBannerList" title="배너 리스트">
+					<i class="xi-apps" aria-hidden="true"></i>
+				</a>
+			</p>
+			<div class="bnWrap" id="bnSlider">
+				
+					
+						<li>
+							<a href="https://www.gbe.kr/use"
+								 target="_blank" title="경상북도학교시설예약시스템"> 
+								<img src="/common/fileDownload.do?fileKey=242214" alt="경상북도학교시설예약시스템">
+							</a>
+						</li>
+					
+					
+				
+			</div>
+		</div>
+	</div>
+	<!--// 배너존 -->
+</div>
+<!-- // 컨테이너 -->
+
+
+
+
+
+
+
+<script>
+
+$(document).ready(function(){ 
+	
+	//팝업 사이즈 조정(모바일시)
+	var width = $(window).width();
+	var height = $(window).height();
+	
+	
+	
+		
+		var widthPopUpList = $(window).width();
+		var heightPopUpList = $(window).height();
+		
+		
+		
+});
+</script>
+
+<!-- 
+메인이미지 등록건수 체크
+해당 건수로 메인이미지영역에 dots표시여부 설정 -> 설정이 필요한 /js/web/sysId/main.js에서 설정 필요
+ -->
+<input type="hidden" name="mainImgCnt" id="mainImgCnt"  value="0"/>
+
+
+
+
+            
+
+	
+	
+		
+			
+			
+			<!-- 일반팝업 리스트 -->
+			
+			
+			<!-- //일반팝업리스트 -->
+			
+			
+			<!-- 팝업 리스트 -->
+			
+			<div id="popUpList" style="display:none;">
+					<div class="popup_tbl">
+						<table>
+							<colgroup>
+								<col style="width:75%;">
+								<col style="width:25%;">
+							</colgroup>
+					        <tbody>
+								
+							</tbody>
+						</table>
+					</div>
+				<div style="background-color:#3b568f; height:20px; text-align:right; width:100%"><a href="javascript:" class="popupCookieSet" style="color:#fff" data-seq="popCookiePopUpList_job" >하루동안 열지 않음 [ 클릭 ] </a></div>
+			</div>
+			<!-- //팝업 리스트 -->
+			
+			<!-- 팝업 리스트 상세보기 -->
+			
+			
+			<!-- //팝업 리스트 상세보기 -->
+			
+	
+
+
+        </div>
+        <!-- //container -->
+
+
+
+
+        <!-- footer -->
+        
+
+
+
+
+
+		<!-- footer -->
+		<footer id="footer">
+			<div class="container">
+				<div class="footer_link">
+					<ul>
+						<li><a href=""><strong>개인정보처리방침</strong></a></li>
+						<li><a href="">영상정보처리기기운영방침</a></li>
+					</ul>
+
+					
+					
+					<div class="siteLink" id="siteLink">
+						
+					</div>
+				</div>
+                
+				<address>
+				
+					<span><i class="xi-maker-drop" aria-hidden="true"></i>경북 안동시 풍천면 도청대로 511 (갈전리) (우)36759</span>
+				
+				
+					<span><i class="xi-call" aria-hidden="true"></i> 054-1396(콜센터)</span>
+				
+				
+					<span><i class="xi-print" aria-hidden="true"></i> 054-805-3649</span>
+				
+			</address>
+					<p class="copyright">Copyright(c) 경상북도온라인채용시스템. All rights reserved</p>
+					<a href="" class="btn_top">
+						<p><i class="xi-angle-up" aria-hidden="true"></i></p>
+						<p>TOP</p>
+					</a>
+				</div>
+			</div>
+			</footer>
+		<!-- // footer -->
+        <!-- // footer -->
+
+    </div>
+</body>
+
+</html>
