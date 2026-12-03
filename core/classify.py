@@ -45,7 +45,15 @@ def classify(item, cfg):
 
     if any(_compact(x) in t_title for x in cfg["exclude"]):
         return None
-    if not any(_compact(m) in t_org for m in cfg["org_markers"]):
+
+    if item.get("org_rule") == "school":
+        # 고용24처럼 사업장명이 바로 나오는 곳: 학교·교육청이 올린 공고인지로 판별
+        if not any(_compact(m) in t_org for m in cfg["school_org_markers"]):
+            return None
+        is_school = "학교" in t_org and "대학" not in t_org  # '학교법인 ○○학원'은 통과
+        if any(_compact(x) in t_org for x in cfg["school_org_exclude"]) and not is_school:
+            return None
+    elif not any(_compact(m) in t_org for m in cfg["org_markers"]):
         return None
 
     tag = None
@@ -53,6 +61,8 @@ def classify(item, cfg):
         if any(_compact(w) in t_title for w in words):
             tag = name
             break
+    if tag is None:
+        tag = item.get("default_tag")  # 교육공무직 전용 게시판 등은 태그가 안 맞아도 포함
     if tag is None:
         return None
 

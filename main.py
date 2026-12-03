@@ -11,7 +11,7 @@ from zoneinfo import ZoneInfo
 import yaml
 
 from core.classify import classify
-from scrapers import korea_kr
+from scrapers import gbe, korea_kr, work24
 
 ROOT = Path(__file__).parent
 DB_PATH = ROOT / "data" / "jobs.json"
@@ -21,6 +21,8 @@ KST = ZoneInfo("Asia/Seoul")
 
 SCRAPERS = {
     "korea_kr": korea_kr,
+    "gbe": gbe,
+    "work24": work24,
 }
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(name)s %(message)s")
@@ -41,13 +43,16 @@ def load_db():
 
 
 def run_source(name, module, db, cfg):
-    """테스트용: FIXTURE_HTML 환경변수가 있으면 인터넷 대신 그 파일을 읽음."""
-    fixture = os.environ.get("FIXTURE_HTML")
-    if fixture:
-        return module.parse_list(Path(fixture).read_text(encoding="utf-8")), ["테스트 데이터"]
+    """테스트용: FIXTURE_DIR 환경변수가 있으면 인터넷 대신 그 폴더의 <소스이름>.html 을 읽음."""
+    fixture_dir = os.environ.get("FIXTURE_DIR")
+    if fixture_dir:
+        path = Path(fixture_dir) / f"{name}.html"
+        if not path.exists():
+            return [], ["테스트 파일 없음"]
+        return module.parse_list(path.read_text(encoding="utf-8")), ["테스트 데이터"]
     known = {j["source_id"] for j in db["jobs"].values() if j["source"] == name}
-    pages = cfg["max_pages"] if known else cfg["first_run_pages"]
-    return module.fetch(known, max_pages=pages, delay=cfg["request_delay_sec"])
+    normal, first = cfg["pages"].get(name, [5, 5])
+    return module.fetch(known, max_pages=normal if known else first, delay=cfg["request_delay_sec"])
 
 
 def main():
