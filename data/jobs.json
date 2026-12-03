@@ -23,7 +23,7 @@
    "posted": "2026-12-02",
    "deadline": "2026-12-22",
    "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401230",
-   "tag": "기타 교육공무직",
+   "tag": "행정·시설 대체직",
    "region": "부산",
    "first_seen": "2026-12-03",
    "closed": false
@@ -179,6 +179,38 @@
    "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401135",
    "tag": "영양사",
    "region": "서울",
+   "first_seen": "2026-12-03",
+   "closed": false
+  },
+  "work24:K141212612030019": {
+   "source": "work24",
+   "source_name": "고용24",
+   "source_id": "K141212612030019",
+   "title": "차량기사님 모집",
+   "org": "은성유치원 (경상북도 구미시 인동46길)",
+   "posted": "2026-12-03",
+   "deadline": "2027-02-02",
+   "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K141212612030019&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+   "org_rule": "school",
+   "default_tag": "기타 교육공무직",
+   "tag": "기타 교육공무직",
+   "region": "경북",
+   "first_seen": "2026-12-03",
+   "closed": false
+  },
+  "work24:K141222612030006": {
+   "source": "work24",
+   "source_name": "고용24",
+   "source_id": "K141222612030006",
+   "title": "금강유치원 부담임 교사 모집",
+   "org": "금강사금강유치원 (경상북도 김천시 가메실5길)",
+   "posted": "2026-12-03",
+   "deadline": "2027-02-02",
+   "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K141222612030006&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+   "org_rule": "school",
+   "default_tag": "기타 교육공무직",
+   "tag": "기타 교육공무직",
+   "region": "경북",
    "first_seen": "2026-12-03",
    "closed": false
   }
