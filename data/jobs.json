@@ -124,7 +124,7 @@
    "tag": "특수교육실무사",
    "region": "대구",
    "first_seen": "2026-12-03",
-   "closed": false
+   "closed": true
   },
   "korea_kr:400849": {
    "source": "korea_kr",
@@ -138,7 +138,7 @@
    "tag": "행정·시설 대체직",
    "region": "인천",
    "first_seen": "2026-12-03",
-   "closed": false
+   "closed": true
   },
   "korea_kr:400686": {
    "source": "korea_kr",
@@ -212,6 +212,90 @@
    "tag": "기타 교육공무직",
    "region": "경북",
    "first_seen": "2026-12-03",
+   "closed": false
+  },
+  "korea_kr:401494": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "401494",
+   "title": "2026년 서울길음유치원 지방공무원(교육행정직(사무운영직)) 대체직원 채용 공고",
+   "org": "서울특별시교육청 서울특별시성북강북교육지원청",
+   "posted": "2026-12-04",
+   "deadline": "2026-12-08",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401494",
+   "tag": "기타 교육공무직",
+   "region": "서울",
+   "first_seen": "2026-12-04",
+   "closed": false
+  },
+  "korea_kr:401493": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "401493",
+   "title": "2026년 청덕초등학교 교육공무직(교육실무사(늘봄)) 대체직원 채용 공고",
+   "org": "서울특별시교육청 서울특별시성북강북교육지원청",
+   "posted": "2026-12-04",
+   "deadline": "2026-12-08",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401493",
+   "tag": "교육실무사",
+   "region": "서울",
+   "first_seen": "2026-12-04",
+   "closed": false
+  },
+  "korea_kr:401476": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "401476",
+   "title": "2026학년도 예일초등학교 사무행정실무사 모집 공고",
+   "org": "서울특별시교육청 서울특별시서부교육지원청 예일초등학교",
+   "posted": "2026-12-04",
+   "deadline": "2026-12-08",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401476",
+   "tag": "행정실무사",
+   "region": "서울",
+   "first_seen": "2026-12-04",
+   "closed": false
+  },
+  "korea_kr:401471": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "401471",
+   "title": "[공고] 2026년도 12월 북부교육지원청 관내 신상중학교 교육공무직원 대체직원 채용지원 채용계획 공고",
+   "org": "서울특별시교육청 서울특별시북부교육지원청",
+   "posted": "2026-12-04",
+   "deadline": "2026-12-09",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401471",
+   "tag": "기타 교육공무직",
+   "region": "서울",
+   "first_seen": "2026-12-04",
+   "closed": false
+  },
+  "korea_kr:401457": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "401457",
+   "title": "부산광역시동래교육지원청 지방임기제공무원(변호사) 임용시험 재공고(2차)",
+   "org": "부산광역시교육청 부산광역시동래교육지원청",
+   "posted": "2026-12-04",
+   "deadline": "2026-12-16",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401457",
+   "tag": "기타 교육공무직",
+   "region": "부산",
+   "first_seen": "2026-12-04",
+   "closed": false
+  },
+  "korea_kr:401447": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "401447",
+   "title": "은평중학교 2027년 교육공무직원(영양사) 대체직원 채용 공고",
+   "org": "서울특별시교육청 서울특별시서부교육지원청 은평중학교",
+   "posted": "2026-12-04",
+   "deadline": "2026-12-09",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401447",
+   "tag": "영양사",
+   "region": "서울",
+   "first_seen": "2026-12-04",
    "closed": false
   }
  }
