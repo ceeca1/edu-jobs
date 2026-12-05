@@ -110,7 +110,7 @@
    "tag": "영양사",
    "region": "서울",
    "first_seen": "2026-12-03",
-   "closed": false
+   "closed": true
   },
   "korea_kr:400882": {
    "source": "korea_kr",
