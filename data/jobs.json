@@ -68,7 +68,7 @@
    "tag": "영양사",
    "region": "서울",
    "first_seen": "2026-12-03",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401131": {
    "source": "korea_kr",
@@ -82,7 +82,7 @@
    "tag": "행정·시설 대체직",
    "region": "서울",
    "first_seen": "2026-12-03",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401130": {
    "source": "korea_kr",
@@ -96,7 +96,7 @@
    "tag": "행정·시설 대체직",
    "region": "서울",
    "first_seen": "2026-12-03",
-   "closed": false
+   "closed": true
   },
   "korea_kr:400981": {
    "source": "korea_kr",
@@ -180,7 +180,7 @@
    "tag": "영양사",
    "region": "서울",
    "first_seen": "2026-12-03",
-   "closed": false
+   "closed": true
   },
   "work24:K141212612030019": {
    "source": "work24",
@@ -296,6 +296,48 @@
    "tag": "영양사",
    "region": "서울",
    "first_seen": "2026-12-04",
+   "closed": false
+  },
+  "korea_kr:401569": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "401569",
+   "title": "2027년 서울여자상업고등학교 배움터지킴이 자원봉사자 위촉",
+   "org": "서울특별시교육청 서울여자상업고등학교",
+   "posted": "2026-12-07",
+   "deadline": "2026-12-11",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401569",
+   "tag": "당직·청소·지킴이",
+   "region": "서울",
+   "first_seen": "2026-12-07",
+   "closed": false
+  },
+  "korea_kr:401557": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "401557",
+   "title": "서울동구고등학교 사무직원 출산휴가 대체 채용공고",
+   "org": "서울특별시교육청 서울동구고등학교",
+   "posted": "2026-12-07",
+   "deadline": "2026-12-14",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401557",
+   "tag": "행정·시설 대체직",
+   "region": "서울",
+   "first_seen": "2026-12-07",
+   "closed": false
+  },
+  "korea_kr:401547": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "401547",
+   "title": "수원 영신중학교 당직전담원 채용공고",
+   "org": "경기도교육청 경기도수원교육지원청 영신중학교",
+   "posted": "2026-12-07",
+   "deadline": "2026-12-11",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401547",
+   "tag": "당직·청소·지킴이",
+   "region": "경기",
+   "first_seen": "2026-12-07",
    "closed": false
   }
  }
