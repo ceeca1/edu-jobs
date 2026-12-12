@@ -282,7 +282,7 @@
    "tag": "당직·청소·지킴이",
    "region": "서울",
    "first_seen": "2026-12-07",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401557": {
    "source": "korea_kr",
@@ -310,7 +310,7 @@
    "tag": "당직·청소·지킴이",
    "region": "경기",
    "first_seen": "2026-12-07",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401733": {
    "source": "korea_kr",
@@ -366,7 +366,7 @@
    "tag": "행정·시설 대체직",
    "region": "서울",
    "first_seen": "2026-12-08",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401623": {
    "source": "korea_kr",
@@ -1337,7 +1337,7 @@
    "tag": "조리실무사",
    "region": "경북",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "gbe:1890-1670024": {
    "source": "gbe",
