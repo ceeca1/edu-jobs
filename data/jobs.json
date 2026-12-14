@@ -1650,6 +1650,38 @@
    "region": "경북",
    "first_seen": "2026-12-11",
    "closed": false
+  },
+  "work24:K141112612140059": {
+   "source": "work24",
+   "source_name": "고용24",
+   "source_id": "K141112612140059",
+   "title": "포항직업전문학교의 전기기능사 자격증취득 교육의 교사를 모집합니다.",
+   "org": "포항직업전문학교 (경상북도 포항시 남구)",
+   "posted": "2026-12-14",
+   "deadline": "2026-12-20",
+   "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K141112612140059&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+   "org_rule": "school",
+   "default_tag": "기타 교육공무직",
+   "tag": "기타 교육공무직",
+   "region": "경북",
+   "first_seen": "2026-12-14",
+   "closed": false
+  },
+  "work24:K140162612140016": {
+   "source": "work24",
+   "source_name": "고용24",
+   "source_id": "K140162612140016",
+   "title": "부담임교사 모집",
+   "org": "율하유치원 (대구광역시 동구 안심로16길)",
+   "posted": "2026-12-14",
+   "deadline": "2027-01-15",
+   "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K140162612140016&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+   "org_rule": "school",
+   "default_tag": "기타 교육공무직",
+   "tag": "기타 교육공무직",
+   "region": "대구",
+   "first_seen": "2026-12-14",
+   "closed": false
   }
  }
 }
