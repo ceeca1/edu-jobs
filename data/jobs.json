@@ -40,7 +40,7 @@
    "tag": "행정·시설 대체직",
    "region": "서울",
    "first_seen": "2026-12-03",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401146": {
    "source": "korea_kr",
@@ -137,20 +137,6 @@
    "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=400849",
    "tag": "행정·시설 대체직",
    "region": "인천",
-   "first_seen": "2026-12-03",
-   "closed": true
-  },
-  "korea_kr:400686": {
-   "source": "korea_kr",
-   "source_name": "나라일터(정책브리핑)",
-   "source_id": "400686",
-   "title": "제주특별자치도교육청 일반임기제공무원 채용 계획 재공고 (변호사 (6급))",
-   "org": "제주특별자치도교육청",
-   "posted": "2026-11-26",
-   "deadline": "2026-11-30",
-   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=400686",
-   "tag": "기타 교육공무직",
-   "region": "제주",
    "first_seen": "2026-12-03",
    "closed": true
   },
@@ -296,7 +282,7 @@
    "tag": "행정·시설 대체직",
    "region": "서울",
    "first_seen": "2026-12-07",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401547": {
    "source": "korea_kr",
@@ -338,7 +324,7 @@
    "tag": "행정·시설 대체직",
    "region": "서울",
    "first_seen": "2026-12-08",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401649": {
    "source": "korea_kr",
@@ -472,7 +458,7 @@
    "tag": "행정·시설 대체직",
    "region": "서울",
    "first_seen": "2026-12-09",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401800": {
    "source": "korea_kr",
@@ -486,7 +472,7 @@
    "tag": "조리실무사",
    "region": "경기",
    "first_seen": "2026-12-09",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401778": {
    "source": "korea_kr",
@@ -528,7 +514,7 @@
    "tag": "행정·시설 대체직",
    "region": "경남",
    "first_seen": "2026-12-09",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401758": {
    "source": "korea_kr",
@@ -604,7 +590,7 @@
    "tag": "취업지원관",
    "region": "인천",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:402016": {
    "source": "korea_kr",
@@ -632,7 +618,7 @@
    "tag": "행정·시설 대체직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:402004": {
    "source": "korea_kr",
@@ -646,7 +632,7 @@
    "tag": "행정·시설 대체직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:402003": {
    "source": "korea_kr",
@@ -660,7 +646,7 @@
    "tag": "행정·시설 대체직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401999": {
    "source": "korea_kr",
@@ -674,7 +660,7 @@
    "tag": "행정·시설 대체직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401998": {
    "source": "korea_kr",
@@ -688,7 +674,7 @@
    "tag": "행정·시설 대체직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401988": {
    "source": "korea_kr",
@@ -702,7 +688,7 @@
    "tag": "기타 교육공무직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401986": {
    "source": "korea_kr",
@@ -716,7 +702,7 @@
    "tag": "기타 교육공무직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401985": {
    "source": "korea_kr",
@@ -730,7 +716,7 @@
    "tag": "기타 교육공무직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401984": {
    "source": "korea_kr",
@@ -744,7 +730,7 @@
    "tag": "기타 교육공무직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401982": {
    "source": "korea_kr",
@@ -758,7 +744,7 @@
    "tag": "기타 교육공무직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401981": {
    "source": "korea_kr",
@@ -772,7 +758,7 @@
    "tag": "기타 교육공무직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401979": {
    "source": "korea_kr",
@@ -786,7 +772,7 @@
    "tag": "기타 교육공무직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401978": {
    "source": "korea_kr",
@@ -800,7 +786,7 @@
    "tag": "기타 교육공무직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401977": {
    "source": "korea_kr",
@@ -814,7 +800,7 @@
    "tag": "기타 교육공무직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401976": {
    "source": "korea_kr",
@@ -828,7 +814,7 @@
    "tag": "기타 교육공무직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401975": {
    "source": "korea_kr",
@@ -842,7 +828,7 @@
    "tag": "기타 교육공무직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401974": {
    "source": "korea_kr",
@@ -856,7 +842,7 @@
    "tag": "기타 교육공무직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401973": {
    "source": "korea_kr",
@@ -870,7 +856,7 @@
    "tag": "기타 교육공무직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401972": {
    "source": "korea_kr",
@@ -884,7 +870,7 @@
    "tag": "기타 교육공무직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401971": {
    "source": "korea_kr",
@@ -898,7 +884,7 @@
    "tag": "기타 교육공무직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401969": {
    "source": "korea_kr",
@@ -912,7 +898,7 @@
    "tag": "기타 교육공무직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401968": {
    "source": "korea_kr",
@@ -926,7 +912,7 @@
    "tag": "기타 교육공무직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401966": {
    "source": "korea_kr",
@@ -940,7 +926,7 @@
    "tag": "기타 교육공무직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401964": {
    "source": "korea_kr",
@@ -954,7 +940,7 @@
    "tag": "기타 교육공무직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401958": {
    "source": "korea_kr",
@@ -968,7 +954,7 @@
    "tag": "당직·청소·지킴이",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401957": {
    "source": "korea_kr",
@@ -982,7 +968,7 @@
    "tag": "당직·청소·지킴이",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401956": {
    "source": "korea_kr",
@@ -996,7 +982,7 @@
    "tag": "당직·청소·지킴이",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401955": {
    "source": "korea_kr",
@@ -1010,7 +996,7 @@
    "tag": "당직·청소·지킴이",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401954": {
    "source": "korea_kr",
@@ -1024,7 +1010,7 @@
    "tag": "당직·청소·지킴이",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401953": {
    "source": "korea_kr",
@@ -1038,7 +1024,7 @@
    "tag": "당직·청소·지킴이",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401951": {
    "source": "korea_kr",
@@ -1052,7 +1038,7 @@
    "tag": "당직·청소·지킴이",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401949": {
    "source": "korea_kr",
@@ -1066,7 +1052,7 @@
    "tag": "당직·청소·지킴이",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401948": {
    "source": "korea_kr",
@@ -1080,7 +1066,7 @@
    "tag": "당직·청소·지킴이",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401947": {
    "source": "korea_kr",
@@ -1094,7 +1080,7 @@
    "tag": "당직·청소·지킴이",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401946": {
    "source": "korea_kr",
@@ -1108,7 +1094,7 @@
    "tag": "당직·청소·지킴이",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401938": {
    "source": "korea_kr",
@@ -1122,7 +1108,7 @@
    "tag": "기타 교육공무직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401937": {
    "source": "korea_kr",
@@ -1136,7 +1122,7 @@
    "tag": "기타 교육공무직",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401916": {
    "source": "korea_kr",
@@ -1150,7 +1136,7 @@
    "tag": "당직·청소·지킴이",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401915": {
    "source": "korea_kr",
@@ -1164,7 +1150,7 @@
    "tag": "당직·청소·지킴이",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401914": {
    "source": "korea_kr",
@@ -1178,7 +1164,7 @@
    "tag": "당직·청소·지킴이",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401913": {
    "source": "korea_kr",
@@ -1192,7 +1178,7 @@
    "tag": "당직·청소·지킴이",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401912": {
    "source": "korea_kr",
@@ -1206,7 +1192,7 @@
    "tag": "당직·청소·지킴이",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401911": {
    "source": "korea_kr",
@@ -1220,7 +1206,7 @@
    "tag": "당직·청소·지킴이",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401909": {
    "source": "korea_kr",
@@ -1234,7 +1220,7 @@
    "tag": "당직·청소·지킴이",
    "region": "부산",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401876": {
    "source": "korea_kr",
@@ -1248,7 +1234,7 @@
    "tag": "당직·청소·지킴이",
    "region": "인천",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401837": {
    "source": "korea_kr",
@@ -1474,21 +1460,6 @@
    "first_seen": "2026-12-10",
    "closed": false
   },
-  "gbe:1890-1655835": {
-   "source": "gbe",
-   "source_name": "경북교육청 구인게시판",
-   "source_id": "1890-1655835",
-   "title": "2026학년도 상지미래경영고등학교 교육공무직원(조리실무사) 채용 공고",
-   "org": "경상북도교육청 · 상주 · 상지미래경영고등학교",
-   "posted": "2026-10-16",
-   "deadline": "2026-11-30",
-   "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3636&bbsId=1890&nttSn=1655835",
-   "default_tag": "기타 교육공무직",
-   "tag": "조리실무사",
-   "region": "경북",
-   "first_seen": "2026-12-10",
-   "closed": true
-  },
   "gbe:1890-1650921": {
    "source": "gbe",
    "source_name": "경북교육청 구인게시판",
@@ -1681,6 +1652,118 @@
    "tag": "기타 교육공무직",
    "region": "대구",
    "first_seen": "2026-12-14",
+   "closed": false
+  },
+  "korea_kr:402387": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "402387",
+   "title": "2027학년도 명인중학교 학생보호인력(학교안전지킴이) 자원봉사자 모집 공고",
+   "org": "경기도교육청 경기도수원교육지원청 명인중학교",
+   "posted": "2026-12-15",
+   "deadline": "2026-12-23",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=402387",
+   "tag": "당직·청소·지킴이",
+   "region": "경기",
+   "first_seen": "2026-12-16",
+   "closed": false
+  },
+  "korea_kr:402378": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "402378",
+   "title": "군위교육지원청 지방임기제공무원(기록연구사) 채용 공고",
+   "org": "대구광역시교육청 대구광역시군위교육지원청",
+   "posted": "2026-12-15",
+   "deadline": "2027-01-05",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=402378",
+   "tag": "기타 교육공무직",
+   "region": "대구",
+   "first_seen": "2026-12-16",
+   "closed": false
+  },
+  "korea_kr:402365": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "402365",
+   "title": "[공고] 경상남도교육청 지방임기제공무원 학교미술관 전문인력(6급)·교권보호관(6급·7급)·학교폭력관계회복전문가(7급) 공개모집 공고",
+   "org": "경상남도교육청",
+   "posted": "2026-12-15",
+   "deadline": "2026-12-31",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=402365",
+   "tag": "기타 교육공무직",
+   "region": "경남",
+   "first_seen": "2026-12-16",
+   "closed": false
+  },
+  "korea_kr:402304": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "402304",
+   "title": "2027년도 부산두레학교 임기제 사무직원(사무운영9급) 채용 공고",
+   "org": "부산광역시교육청 부산두레학교",
+   "posted": "2026-12-14",
+   "deadline": "2027-01-04",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=402304",
+   "tag": "행정·시설 대체직",
+   "region": "부산",
+   "first_seen": "2026-12-16",
+   "closed": false
+  },
+  "korea_kr:402268": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "402268",
+   "title": "2026년도 제4회 경상북도교육청 일반임기제공무원(공인노무사) 임용시험 계획 재공고",
+   "org": "경상북도교육청",
+   "posted": "2026-12-14",
+   "deadline": "2027-01-06",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=402268",
+   "tag": "기타 교육공무직",
+   "region": "경북",
+   "first_seen": "2026-12-16",
+   "closed": false
+  },
+  "korea_kr:402239": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "402239",
+   "title": "학교법인 성지학원(성지고등학교) 임기제 일반직원(시설관리9급) 신규채용 공고",
+   "org": "부산광역시교육청 성지고등학교",
+   "posted": "2026-12-14",
+   "deadline": "2026-12-31",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=402239",
+   "tag": "행정·시설 대체직",
+   "region": "부산",
+   "first_seen": "2026-12-16",
+   "closed": false
+  },
+  "korea_kr:402214": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "402214",
+   "title": "2027학년도 배움터 지킴이 자원봉사자 위촉 공고",
+   "org": "서울특별시교육청 서울특별시강서양천교육지원청 덕원중학교",
+   "posted": "2026-12-14",
+   "deadline": "2026-12-21",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=402214",
+   "tag": "당직·청소·지킴이",
+   "region": "서울",
+   "first_seen": "2026-12-16",
+   "closed": false
+  },
+  "korea_kr:402197": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "402197",
+   "title": "2027년도 학교법인 성민육영재단 사무직원 공개 경쟁 임용 계획 공고",
+   "org": "경상남도교육청 창원성민여자고등학교",
+   "posted": "2026-12-14",
+   "deadline": "2027-01-05",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=402197",
+   "tag": "행정·시설 대체직",
+   "region": "경남",
+   "first_seen": "2026-12-16",
    "closed": false
   }
  }
