@@ -240,7 +240,7 @@
    "tag": "기타 교육공무직",
    "region": "부산",
    "first_seen": "2026-12-04",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401447": {
    "source": "korea_kr",
@@ -1278,7 +1278,7 @@
    "tag": "기타 교육공무직",
    "region": "경북",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "gbe:1890-1670877": {
    "source": "gbe",
@@ -1530,7 +1530,7 @@
    "tag": "당직·청소·지킴이",
    "region": "인천",
    "first_seen": "2026-12-11",
-   "closed": false
+   "closed": true
   },
   "korea_kr:402095": {
    "source": "korea_kr",
