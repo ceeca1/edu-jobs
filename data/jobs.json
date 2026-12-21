@@ -56,62 +56,6 @@
    "first_seen": "2026-12-03",
    "closed": true
   },
-  "korea_kr:401136": {
-   "source": "korea_kr",
-   "source_name": "나라일터(정책브리핑)",
-   "source_id": "401136",
-   "title": "서울위례별유치원 영양사, 조리사, 조리실무사 채용 공고",
-   "org": "서울특별시교육청 서울특별시강동송파교육지원청 서울위례별유치원",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-06",
-   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401136",
-   "tag": "영양사",
-   "region": "서울",
-   "first_seen": "2026-12-03",
-   "closed": true
-  },
-  "korea_kr:401131": {
-   "source": "korea_kr",
-   "source_name": "나라일터(정책브리핑)",
-   "source_id": "401131",
-   "title": "[강동송파 관내 학교]서울명일유치원  지방공무원 대체직원(시설) 채용 공고",
-   "org": "서울특별시교육청 서울특별시강동송파교육지원청 서울명일유치원",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-06",
-   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401131",
-   "tag": "행정·시설 대체직",
-   "region": "서울",
-   "first_seen": "2026-12-03",
-   "closed": true
-  },
-  "korea_kr:401130": {
-   "source": "korea_kr",
-   "source_name": "나라일터(정책브리핑)",
-   "source_id": "401130",
-   "title": "[강동송파 관내 학교]서울잠실초등학교  지방공무원 대체직원(행정) 채용 공고",
-   "org": "서울특별시교육청 서울특별시강동송파교육지원청 서울잠실초등학교",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-06",
-   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401130",
-   "tag": "행정·시설 대체직",
-   "region": "서울",
-   "first_seen": "2026-12-03",
-   "closed": true
-  },
-  "korea_kr:401135": {
-   "source": "korea_kr",
-   "source_name": "나라일터(정책브리핑)",
-   "source_id": "401135",
-   "title": "강명중학교 영양사 채용 공고",
-   "org": "서울특별시교육청 서울특별시강동송파교육지원청 강명중학교",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-06",
-   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401135",
-   "tag": "영양사",
-   "region": "서울",
-   "first_seen": "2026-12-03",
-   "closed": true
-  },
   "work24:K141212612030019": {
    "source": "work24",
    "source_name": "고용24",
@@ -1206,7 +1150,7 @@
    "tag": "기타 교육공무직",
    "region": "서울",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "gbe:1890-1671395": {
    "source": "gbe",
@@ -1564,7 +1508,7 @@
    "tag": "기타 교육공무직",
    "region": "경북",
    "first_seen": "2026-12-14",
-   "closed": false
+   "closed": true
   },
   "work24:K140162612140016": {
    "source": "work24",
@@ -1762,7 +1706,7 @@
    "tag": "당직·청소·지킴이",
    "region": "서울",
    "first_seen": "2026-12-16",
-   "closed": false
+   "closed": true
   },
   "work24:K141462612160001": {
    "source": "work24",
@@ -2221,6 +2165,38 @@
    "tag": "영양사",
    "region": "세종",
    "first_seen": "2026-12-20",
+   "closed": false
+  },
+  "work24:KF10812612210002": {
+   "source": "work24",
+   "source_name": "고용24",
+   "source_id": "KF10812612210002",
+   "title": "2027년 경상북도울릉교육지원청 임기제공무원(사회복지) 대체인력 채...",
+   "org": "경상북도울릉교육지원청 (경상북도 울릉군 울릉읍)",
+   "posted": "2026-12-21",
+   "deadline": "2026-12-27",
+   "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KF10812612210002&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+   "org_rule": "school",
+   "default_tag": "기타 교육공무직",
+   "tag": "기타 교육공무직",
+   "region": "경북",
+   "first_seen": "2026-12-21",
+   "closed": false
+  },
+  "work24:KF10882612210001": {
+   "source": "work24",
+   "source_name": "고용24",
+   "source_id": "KF10882612210001",
+   "title": "조리보조 및 청소 도우미",
+   "org": "드림아이유치원 (대구광역시 달성군 다사읍)",
+   "posted": "2026-12-21",
+   "deadline": "2027-01-20",
+   "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KF10882612210001&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+   "org_rule": "school",
+   "default_tag": "기타 교육공무직",
+   "tag": "당직·청소·지킴이",
+   "region": "대구",
+   "first_seen": "2026-12-21",
    "closed": false
   }
  }
