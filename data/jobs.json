@@ -26,7 +26,7 @@
    "tag": "행정·시설 대체직",
    "region": "부산",
    "first_seen": "2026-12-03",
-   "closed": false
+   "closed": true
   },
   "korea_kr:401153": {
    "source": "korea_kr",
@@ -73,34 +73,6 @@
    "region": "경북",
    "first_seen": "2026-12-03",
    "closed": false
-  },
-  "korea_kr:401494": {
-   "source": "korea_kr",
-   "source_name": "나라일터(정책브리핑)",
-   "source_id": "401494",
-   "title": "2026년 서울길음유치원 지방공무원(교육행정직(사무운영직)) 대체직원 채용 공고",
-   "org": "서울특별시교육청 서울특별시성북강북교육지원청",
-   "posted": "2026-12-04",
-   "deadline": "2026-12-08",
-   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401494",
-   "tag": "기타 교육공무직",
-   "region": "서울",
-   "first_seen": "2026-12-04",
-   "closed": true
-  },
-  "korea_kr:401493": {
-   "source": "korea_kr",
-   "source_name": "나라일터(정책브리핑)",
-   "source_id": "401493",
-   "title": "2026년 청덕초등학교 교육공무직(교육실무사(늘봄)) 대체직원 채용 공고",
-   "org": "서울특별시교육청 서울특별시성북강북교육지원청",
-   "posted": "2026-12-04",
-   "deadline": "2026-12-08",
-   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401493",
-   "tag": "교육실무사",
-   "region": "서울",
-   "first_seen": "2026-12-04",
-   "closed": true
   },
   "korea_kr:401471": {
    "source": "korea_kr",
@@ -209,20 +181,6 @@
    "posted": "2026-12-08",
    "deadline": "2026-12-14",
    "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401677",
-   "tag": "행정·시설 대체직",
-   "region": "서울",
-   "first_seen": "2026-12-08",
-   "closed": true
-  },
-  "korea_kr:401649": {
-   "source": "korea_kr",
-   "source_name": "나라일터(정책브리핑)",
-   "source_id": "401649",
-   "title": "[취소공고] 명지고등학교 보일러 시설관리 기간제 직원 채용 관련",
-   "org": "서울특별시교육청 명지고등학교",
-   "posted": "2026-12-07",
-   "deadline": "2026-12-08",
-   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401649",
    "tag": "행정·시설 대체직",
    "region": "서울",
    "first_seen": "2026-12-08",
@@ -1228,36 +1186,6 @@
    "first_seen": "2026-12-10",
    "closed": false
   },
-  "gbe:1890-1669070": {
-   "source": "gbe",
-   "source_name": "경북교육청 구인게시판",
-   "source_id": "1890-1669070",
-   "title": "[긴급]2026학년도 영천전자고등학교 교육공무직원(영양사대체) 채용 재공고",
-   "org": "경상북도교육청 · 영천 · 영천전자고등학교",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-08",
-   "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3636&bbsId=1890&nttSn=1669070",
-   "default_tag": "기타 교육공무직",
-   "tag": "영양사",
-   "region": "경북",
-   "first_seen": "2026-12-10",
-   "closed": true
-  },
-  "gbe:1890-1668537": {
-   "source": "gbe",
-   "source_name": "경북교육청 구인게시판",
-   "source_id": "1890-1668537",
-   "title": "2027년 경상북도교육청 수학문화관 교육공무직원(기관운영실무원) 채용 공고(무기계약직)",
-   "org": "경상북도교육청 · 포항 · 조민경",
-   "posted": "2026-11-29",
-   "deadline": "2026-12-08",
-   "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3636&bbsId=1890&nttSn=1668537",
-   "default_tag": "기타 교육공무직",
-   "tag": "기타 교육공무직",
-   "region": "경북",
-   "first_seen": "2026-12-10",
-   "closed": true
-  },
   "gbe:1890-1668145": {
    "source": "gbe",
    "source_name": "경북교육청 구인게시판",
@@ -1767,7 +1695,7 @@
    "tag": "조리실무사",
    "region": "경기",
    "first_seen": "2026-12-18",
-   "closed": false
+   "closed": true
   },
   "korea_kr:402541": {
    "source": "korea_kr",
@@ -2061,7 +1989,7 @@
    "tag": "기타 교육공무직",
    "region": "경북",
    "first_seen": "2026-12-20",
-   "closed": false
+   "closed": true
   },
   "gbe:1890-1672299": {
    "source": "gbe",
@@ -2091,7 +2019,7 @@
    "tag": "기타 교육공무직",
    "region": "경북",
    "first_seen": "2026-12-20",
-   "closed": false
+   "closed": true
   },
   "gbe:1890-1671816": {
    "source": "gbe",
@@ -2362,6 +2290,54 @@
    "tag": "당직·청소·지킴이",
    "region": "울산",
    "first_seen": "2026-12-22",
+   "closed": false
+  },
+  "work24:K140162612230003": {
+   "source": "work24",
+   "source_name": "고용24",
+   "source_id": "K140162612230003",
+   "title": "[대구시 동구 각산동] 싱어송 유치원 피아노교사채용",
+   "org": "싱어송유치원 (대구광역시 동구 신서로)",
+   "posted": "2026-12-23",
+   "deadline": "2027-02-21",
+   "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K140162612230003&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+   "org_rule": "school",
+   "default_tag": "기타 교육공무직",
+   "tag": "기타 교육공무직",
+   "region": "대구",
+   "first_seen": "2026-12-23",
+   "closed": false
+  },
+  "work24:K140062612230008": {
+   "source": "work24",
+   "source_name": "고용24",
+   "source_id": "K140062612230008",
+   "title": "성장하는 아이들을 위한 따뜻함을 나누세요: 유치원 교사 채용 안내",
+   "org": "서재성모유치원 (대구광역시 달성군 다사읍)",
+   "posted": "2026-12-23",
+   "deadline": "2027-02-21",
+   "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K140062612230008&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+   "org_rule": "school",
+   "default_tag": "기타 교육공무직",
+   "tag": "기타 교육공무직",
+   "region": "대구",
+   "first_seen": "2026-12-23",
+   "closed": false
+  },
+  "work24:KF11282612220013": {
+   "source": "work24",
+   "source_name": "고용24",
+   "source_id": "KF11282612220013",
+   "title": "유치원 청소보조인력 모집",
+   "org": "미래유치원 (대구광역시 북구 팔거천동로)",
+   "posted": "2026-12-22",
+   "deadline": "2027-01-08",
+   "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KF11282612220013&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+   "org_rule": "school",
+   "default_tag": "기타 교육공무직",
+   "tag": "당직·청소·지킴이",
+   "region": "대구",
+   "first_seen": "2026-12-23",
    "closed": false
   }
  }
