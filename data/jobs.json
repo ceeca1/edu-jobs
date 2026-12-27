@@ -130,54 +130,6 @@
    "first_seen": "2026-12-08",
    "closed": true
   },
-  "work24:KJ22142612080003": {
-   "source": "work24",
-   "source_name": "고용24",
-   "source_id": "KJ22142612080003",
-   "title": "[육군3사관학교] 세탁근무원(공무직근로자) 채용 공고",
-   "org": "육군3사관학교 (경상북도 영천시 고경면)",
-   "posted": "2026-12-08",
-   "deadline": "2026-12-12",
-   "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KJ22142612080003&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
-   "org_rule": "school",
-   "default_tag": "기타 교육공무직",
-   "tag": "기타 교육공무직",
-   "region": "경북",
-   "first_seen": "2026-12-08",
-   "closed": true
-  },
-  "work24:KJ22142612080002": {
-   "source": "work24",
-   "source_name": "고용24",
-   "source_id": "KJ22142612080002",
-   "title": "[육군3사관학교] 청소관리원(공무직근로자) 채용 공고",
-   "org": "육군3사관학교 (경상북도 영천시 고경면)",
-   "posted": "2026-12-08",
-   "deadline": "2026-12-12",
-   "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KJ22142612080002&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
-   "org_rule": "school",
-   "default_tag": "기타 교육공무직",
-   "tag": "당직·청소·지킴이",
-   "region": "경북",
-   "first_seen": "2026-12-08",
-   "closed": true
-  },
-  "work24:KJ22142612080001": {
-   "source": "work24",
-   "source_name": "고용24",
-   "source_id": "KJ22142612080001",
-   "title": "[육군3사관학교] 시설관리원(공무직근로자) 채용 공고",
-   "org": "육군3사관학교 (경상북도 영천시 고경면)",
-   "posted": "2026-12-08",
-   "deadline": "2026-12-12",
-   "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KJ22142612080001&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
-   "org_rule": "school",
-   "default_tag": "기타 교육공무직",
-   "tag": "행정·시설 대체직",
-   "region": "경북",
-   "first_seen": "2026-12-08",
-   "closed": true
-  },
   "work24:K131212612080019": {
    "source": "work24",
    "source_name": "고용24",
@@ -2608,7 +2560,7 @@
    "tag": "행정·시설 대체직",
    "region": "서울",
    "first_seen": "2026-12-25",
-   "closed": false
+   "closed": true
   },
   "korea_kr:402996": {
    "source": "korea_kr",
@@ -2622,7 +2574,7 @@
    "tag": "행정·시설 대체직",
    "region": "서울",
    "first_seen": "2026-12-25",
-   "closed": false
+   "closed": true
   },
   "korea_kr:402995": {
    "source": "korea_kr",
@@ -2636,7 +2588,7 @@
    "tag": "행정·시설 대체직",
    "region": "서울",
    "first_seen": "2026-12-25",
-   "closed": false
+   "closed": true
   },
   "korea_kr:402990": {
    "source": "korea_kr",
