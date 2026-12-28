@@ -1890,7 +1890,7 @@
    "tag": "기타 교육공무직",
    "region": "경북",
    "first_seen": "2026-12-21",
-   "closed": false
+   "closed": true
   },
   "work24:KF10882612210001": {
    "source": "work24",
@@ -1962,7 +1962,7 @@
    "tag": "당직·청소·지킴이",
    "region": "서울",
    "first_seen": "2026-12-22",
-   "closed": false
+   "closed": true
   },
   "korea_kr:402768": {
    "source": "korea_kr",
@@ -2722,6 +2722,53 @@
    "region": "경북",
    "first_seen": "2026-12-26",
    "closed": true
+  },
+  "gbe:1890-1675500": {
+   "source": "gbe",
+   "source_name": "경북교육청 구인게시판",
+   "source_id": "1890-1675500",
+   "title": "2027학년도 안동중앙고등학교 생활관[기숙사] 사감 채용 공고",
+   "org": "경상북도교육청 · 안동 · 안동중앙고등학교",
+   "posted": "2026-12-28",
+   "deadline": "2027-01-04",
+   "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3636&bbsId=1890&nttSn=1675500",
+   "default_tag": "기타 교육공무직",
+   "tag": "기타 교육공무직",
+   "region": "경북",
+   "first_seen": "2026-12-28",
+   "closed": false
+  },
+  "work24:K141212612280007": {
+   "source": "work24",
+   "source_name": "고용24",
+   "source_id": "K141212612280007",
+   "title": "유치원 정담임교사 구함",
+   "org": "태양유치원 (경상북도 구미시 고아읍)",
+   "posted": "2026-12-28",
+   "deadline": "2027-01-11",
+   "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K141212612280007&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+   "org_rule": "school",
+   "default_tag": "기타 교육공무직",
+   "tag": "기타 교육공무직",
+   "region": "경북",
+   "first_seen": "2026-12-28",
+   "closed": false
+  },
+  "work24:K131612612280005": {
+   "source": "work24",
+   "source_name": "고용24",
+   "source_id": "K131612612280005",
+   "title": "직업상담사, 학원, 직업학교 사무행정직 모집",
+   "org": "고용노동부지정울산용접직업전문학교 (울산광역시 중구 학성로)",
+   "posted": "2026-12-28",
+   "deadline": "2027-01-12",
+   "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K131612612280005&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+   "org_rule": "school",
+   "default_tag": "기타 교육공무직",
+   "tag": "기타 교육공무직",
+   "region": "울산",
+   "first_seen": "2026-12-28",
+   "closed": false
   }
  }
 }
