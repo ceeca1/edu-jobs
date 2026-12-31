@@ -46,20 +46,6 @@
    "first_seen": "2026-12-03",
    "closed": false
   },
-  "korea_kr:401457": {
-   "source": "korea_kr",
-   "source_name": "나라일터(정책브리핑)",
-   "source_id": "401457",
-   "title": "부산광역시동래교육지원청 지방임기제공무원(변호사) 임용시험 재공고(2차)",
-   "org": "부산광역시교육청 부산광역시동래교육지원청",
-   "posted": "2026-12-04",
-   "deadline": "2026-12-16",
-   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401457",
-   "tag": "기타 교육공무직",
-   "region": "부산",
-   "first_seen": "2026-12-04",
-   "closed": true
-  },
   "korea_kr:401733": {
    "source": "korea_kr",
    "source_name": "나라일터(정책브리핑)",
@@ -222,21 +208,6 @@
    "first_seen": "2026-12-10",
    "closed": true
   },
-  "gbe:1890-1671079": {
-   "source": "gbe",
-   "source_name": "경북교육청 구인게시판",
-   "source_id": "1890-1671079",
-   "title": "우석여자고등학교 학교운동부지도자(정구)  채용 공고",
-   "org": "경상북도교육청 · 상주 · 우석여자고등학교",
-   "posted": "2026-12-09",
-   "deadline": "2026-12-16",
-   "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3636&bbsId=1890&nttSn=1671079",
-   "default_tag": "기타 교육공무직",
-   "tag": "기타 교육공무직",
-   "region": "경북",
-   "first_seen": "2026-12-10",
-   "closed": true
-  },
   "gbe:1890-1670877": {
    "source": "gbe",
    "source_name": "경북교육청 구인게시판",
@@ -368,20 +339,6 @@
    "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=402125",
    "tag": "당직·청소·지킴이",
    "region": "서울",
-   "first_seen": "2026-12-11",
-   "closed": true
-  },
-  "korea_kr:402114": {
-   "source": "korea_kr",
-   "source_name": "나라일터(정책브리핑)",
-   "source_id": "402114",
-   "title": "2027학년도 부평공업고등학교 배움터지킴이 모집 공고",
-   "org": "인천광역시교육청 부평공업고등학교",
-   "posted": "2026-12-11",
-   "deadline": "2026-12-16",
-   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=402114",
-   "tag": "당직·청소·지킴이",
-   "region": "인천",
    "first_seen": "2026-12-11",
    "closed": true
   },
@@ -703,7 +660,7 @@
    "tag": "조리실무사",
    "region": "경북",
    "first_seen": "2026-12-16",
-   "closed": false
+   "closed": true
   },
   "work24:K140142612160026": {
    "source": "work24",
@@ -763,7 +720,7 @@
    "tag": "기타 교육공무직",
    "region": "대전",
    "first_seen": "2026-12-18",
-   "closed": false
+   "closed": true
   },
   "korea_kr:402570": {
    "source": "korea_kr",
@@ -996,7 +953,7 @@
    "tag": "당직·청소·지킴이",
    "region": "경북",
    "first_seen": "2026-12-20",
-   "closed": false
+   "closed": true
   },
   "gbe:1890-1673100": {
    "source": "gbe",
@@ -1026,7 +983,7 @@
    "tag": "조리실무사",
    "region": "경북",
    "first_seen": "2026-12-20",
-   "closed": false
+   "closed": true
   },
   "gbe:1890-1672746": {
    "source": "gbe",
@@ -1248,7 +1205,7 @@
    "tag": "조리실무사",
    "region": "인천",
    "first_seen": "2026-12-22",
-   "closed": false
+   "closed": true
   },
   "korea_kr:402746": {
    "source": "korea_kr",
@@ -1510,7 +1467,7 @@
    "tag": "기타 교육공무직",
    "region": "경기",
    "first_seen": "2026-12-25",
-   "closed": false
+   "closed": true
   },
   "korea_kr:402954": {
    "source": "korea_kr",
@@ -2534,6 +2491,92 @@
    "tag": "행정·시설 대체직",
    "region": "경북",
    "first_seen": "2026-12-30",
+   "closed": false
+  },
+  "korea_kr:403772": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "403772",
+   "title": "2027학년도 유신고등학교 조리실무사 채용 공고",
+   "org": "경기도교육청 유신고등학교",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-08",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=403772",
+   "tag": "조리실무사",
+   "region": "경기",
+   "first_seen": "2026-12-31",
+   "closed": false
+  },
+  "korea_kr:403746": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "403746",
+   "title": "2027학년도 안산중학교 교육공무직원 채용 공고",
+   "org": "경기도교육청 경기도안산교육지원청 안산중학교",
+   "posted": "2026-12-30",
+   "deadline": "2027-01-06",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=403746",
+   "tag": "기타 교육공무직",
+   "region": "경기",
+   "first_seen": "2026-12-31",
+   "closed": false
+  },
+  "korea_kr:403725": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "403725",
+   "title": "인천아라중학교 교무행정실무사(기간제) 채용 공고",
+   "org": "인천광역시교육청 인천광역시서부교육지원청 인천아라중학교",
+   "posted": "2026-12-30",
+   "deadline": "2027-01-04",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=403725",
+   "tag": "교무실무사",
+   "region": "인천",
+   "first_seen": "2026-12-31",
+   "closed": false
+  },
+  "korea_kr:403721": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "403721",
+   "title": "제주특별자치도교육청 일반임기제공무원 채용 계획 재공고 (변호사-교육활동보호 (6급))",
+   "org": "제주특별자치도교육청",
+   "posted": "2026-12-30",
+   "deadline": "2027-01-06",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=403721",
+   "tag": "기타 교육공무직",
+   "region": "제주",
+   "first_seen": "2026-12-31",
+   "closed": false
+  },
+  "korea_kr:403695": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "403695",
+   "title": "2027학년도 사무직원 육아휴직 대체 기간제근로자(사무행정실무사) 채용 계획(안) 수립",
+   "org": "서울특별시교육청 중앙대학교사범대학부속고등학교",
+   "posted": "2026-12-30",
+   "deadline": "2027-01-05",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=403695",
+   "tag": "행정실무사",
+   "region": "서울",
+   "first_seen": "2026-12-31",
+   "closed": false
+  },
+  "work24:K141412612310002": {
+   "source": "work24",
+   "source_name": "고용24",
+   "source_id": "K141412612310002",
+   "title": "안동유치원 교사 채용",
+   "org": "안동유치원 (경상북도 안동시 서동문로)",
+   "posted": "2026-12-31",
+   "deadline": "2027-02-27",
+   "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K141412612310002&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+   "org_rule": "school",
+   "default_tag": "기타 교육공무직",
+   "tag": "기타 교육공무직",
+   "region": "경북",
+   "first_seen": "2026-12-31",
    "closed": false
   }
  }
