@@ -104,20 +104,6 @@
    "first_seen": "2026-12-09",
    "closed": true
   },
-  "korea_kr:401777": {
-   "source": "korea_kr",
-   "source_name": "나라일터(정책브리핑)",
-   "source_id": "401777",
-   "title": "2027년 인천광역시교육청 취학관리 전담인력(교무행정실무사) 채용 공고",
-   "org": "인천광역시교육청 학교교육국",
-   "posted": "2026-12-09",
-   "deadline": "2026-12-17",
-   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401777",
-   "tag": "교무실무사",
-   "region": "인천",
-   "first_seen": "2026-12-09",
-   "closed": true
-  },
   "korea_kr:401758": {
    "source": "korea_kr",
    "source_name": "나라일터(정책브리핑)",
@@ -208,21 +194,6 @@
    "first_seen": "2026-12-10",
    "closed": true
   },
-  "gbe:1890-1670877": {
-   "source": "gbe",
-   "source_name": "경북교육청 구인게시판",
-   "source_id": "1890-1670877",
-   "title": "포항교육지원청  특수교육지원센터 계약제 언어치료사(대체인력) 채용 공고(3차)",
-   "org": "경상북도교육청 · 포항 · 강은정",
-   "posted": "2026-12-08",
-   "deadline": "2026-12-17",
-   "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3636&bbsId=1890&nttSn=1670877",
-   "default_tag": "기타 교육공무직",
-   "tag": "기타 교육공무직",
-   "region": "경북",
-   "first_seen": "2026-12-10",
-   "closed": true
-  },
   "gbe:1890-1670814": {
    "source": "gbe",
    "source_name": "경북교육청 구인게시판",
@@ -266,7 +237,7 @@
    "tag": "교무실무사",
    "region": "경북",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "gbe:1890-1662913": {
    "source": "gbe",
@@ -311,7 +282,7 @@
    "tag": "기타 교육공무직",
    "region": "경북",
    "first_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   "gbe:1890-1650502": {
    "source": "gbe",
@@ -327,34 +298,6 @@
    "region": "경북",
    "first_seen": "2026-12-10",
    "closed": false
-  },
-  "korea_kr:402125": {
-   "source": "korea_kr",
-   "source_name": "나라일터(정책브리핑)",
-   "source_id": "402125",
-   "title": "2027학년도 숭실중학교 배움터지킴이 위촉 공고",
-   "org": "서울특별시교육청 서울특별시서부교육지원청 숭실중학교",
-   "posted": "2026-12-11",
-   "deadline": "2026-12-17",
-   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=402125",
-   "tag": "당직·청소·지킴이",
-   "region": "서울",
-   "first_seen": "2026-12-11",
-   "closed": true
-  },
-  "korea_kr:402095": {
-   "source": "korea_kr",
-   "source_name": "나라일터(정책브리핑)",
-   "source_id": "402095",
-   "title": "라온고등학교 교육공무직원(체육코치-야구부코치) 모집 공고",
-   "org": "경기도교육청 라온고등학교",
-   "posted": "2026-12-11",
-   "deadline": "2026-12-17",
-   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=402095",
-   "tag": "기타 교육공무직",
-   "region": "경기",
-   "first_seen": "2026-12-11",
-   "closed": true
   },
   "korea_kr:402061": {
    "source": "korea_kr",
@@ -504,7 +447,7 @@
    "tag": "기타 교육공무직",
    "region": "경남",
    "first_seen": "2026-12-16",
-   "closed": false
+   "closed": true
   },
   "korea_kr:402304": {
    "source": "korea_kr",
@@ -546,7 +489,7 @@
    "tag": "행정·시설 대체직",
    "region": "부산",
    "first_seen": "2026-12-16",
-   "closed": false
+   "closed": true
   },
   "korea_kr:402214": {
    "source": "korea_kr",
@@ -676,7 +619,7 @@
    "tag": "기타 교육공무직",
    "region": "대구",
    "first_seen": "2026-12-16",
-   "closed": false
+   "closed": true
   },
   "work24:K140022612160019": {
    "source": "work24",
@@ -692,7 +635,7 @@
    "tag": "기타 교육공무직",
    "region": "대구",
    "first_seen": "2026-12-16",
-   "closed": false
+   "closed": true
   },
   "korea_kr:402631": {
    "source": "korea_kr",
@@ -748,7 +691,7 @@
    "tag": "기타 교육공무직",
    "region": "강원",
    "first_seen": "2026-12-18",
-   "closed": false
+   "closed": true
   },
   "korea_kr:402534": {
    "source": "korea_kr",
@@ -1060,21 +1003,6 @@
    "first_seen": "2026-12-20",
    "closed": true
   },
-  "gbe:1890-1671816": {
-   "source": "gbe",
-   "source_name": "경북교육청 구인게시판",
-   "source_id": "1890-1671816",
-   "title": "호서남초등학교 학교운동부지도자(씨름) 채용 공고",
-   "org": "경상북도교육청 · 문경 · 호서남초등학교",
-   "posted": "2026-12-11",
-   "deadline": "2026-12-17",
-   "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3636&bbsId=1890&nttSn=1671816",
-   "default_tag": "기타 교육공무직",
-   "tag": "기타 교육공무직",
-   "region": "경북",
-   "first_seen": "2026-12-20",
-   "closed": true
-  },
   "gbe:1890-1671666": {
    "source": "gbe",
    "source_name": "경북교육청 구인게시판",
@@ -1297,7 +1225,7 @@
    "tag": "기타 교육공무직",
    "region": "경북",
    "first_seen": "2026-12-22",
-   "closed": false
+   "closed": true
   },
   "work24:KF11662612220002": {
    "source": "work24",
@@ -1453,7 +1381,7 @@
    "tag": "교무실무사",
    "region": "인천",
    "first_seen": "2026-12-25",
-   "closed": false
+   "closed": true
   },
   "korea_kr:402964": {
    "source": "korea_kr",
@@ -2577,6 +2505,92 @@
    "tag": "기타 교육공무직",
    "region": "경북",
    "first_seen": "2026-12-31",
+   "closed": false
+  },
+  "korea_kr:403867": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "403867",
+   "title": "대구광역시동부교육지원청 2027년 상반기 교육공무직원(조리사) 채용 공고",
+   "org": "대구광역시교육청 대구광역시동부교육지원청",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-06",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=403867",
+   "tag": "조리실무사",
+   "region": "대구",
+   "first_seen": "2027-01-01",
+   "closed": false
+  },
+  "korea_kr:403865": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "403865",
+   "title": "대구광역시서부교육지원청 2027년 상반기 교육공무직원(조리사) 채용 공고",
+   "org": "대구광역시교육청 대구광역시서부교육지원청",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-06",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=403865",
+   "tag": "조리실무사",
+   "region": "대구",
+   "first_seen": "2027-01-01",
+   "closed": false
+  },
+  "korea_kr:403862": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "403862",
+   "title": "(대구광역시달성교육지원청) 2027년 상반기 교육공무직원(조리사) 신규 채용 공고",
+   "org": "대구광역시교육청 대구광역시달성교육지원청",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-06",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=403862",
+   "tag": "조리실무사",
+   "region": "대구",
+   "first_seen": "2027-01-01",
+   "closed": false
+  },
+  "korea_kr:403855": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "403855",
+   "title": "대구광역시남부교육지원청 2027년 상반기 교육공무직원(조리사) 신규 채용 공고",
+   "org": "대구광역시교육청 대구광역시남부교육지원청",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-06",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=403855",
+   "tag": "조리실무사",
+   "region": "대구",
+   "first_seen": "2027-01-01",
+   "closed": false
+  },
+  "korea_kr:403812": {
+   "source": "korea_kr",
+   "source_name": "나라일터(정책브리핑)",
+   "source_id": "403812",
+   "title": "2027년 학교법인소년의집학원(부산알로이시오초등학교) 임기제 사무직원 신규 채용 재공고",
+   "org": "부산광역시교육청 부산광역시서부교육지원청 부산알로이시오초등학교",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-08",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=403812",
+   "tag": "행정·시설 대체직",
+   "region": "부산",
+   "first_seen": "2027-01-01",
+   "closed": false
+  },
+  "work24:K141322612310004": {
+   "source": "work24",
+   "source_name": "고용24",
+   "source_id": "K141322612310004",
+   "title": "2027년도 학교법인 대영교육재단 사무직원(일반직) 채용 공고",
+   "org": "대영고등학교 (경상북도 영주시 구성로150번길)",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-28",
+   "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K141322612310004&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+   "org_rule": "school",
+   "default_tag": "기타 교육공무직",
+   "tag": "행정·시설 대체직",
+   "region": "경북",
+   "first_seen": "2027-01-01",
    "closed": false
   }
  }
