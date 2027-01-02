@@ -60,20 +60,6 @@
    "first_seen": "2026-12-08",
    "closed": true
   },
-  "korea_kr:401616": {
-   "source": "korea_kr",
-   "source_name": "나라일터(정책브리핑)",
-   "source_id": "401616",
-   "title": "[영동일고]2027학년도 배움터지킴이 자원봉사자 위촉 공고",
-   "org": "서울특별시교육청 영동일고등학교",
-   "posted": "2026-12-07",
-   "deadline": "2026-12-18",
-   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401616",
-   "tag": "당직·청소·지킴이",
-   "region": "서울",
-   "first_seen": "2026-12-08",
-   "closed": true
-  },
   "work24:K131212612080019": {
    "source": "work24",
    "source_name": "고용24",
@@ -89,34 +75,6 @@
    "region": "울산",
    "first_seen": "2026-12-08",
    "closed": false
-  },
-  "korea_kr:401778": {
-   "source": "korea_kr",
-   "source_name": "나라일터(정책브리핑)",
-   "source_id": "401778",
-   "title": "[제2027-01호]서울여자상업고등학교 교육공무직원 교육실무사[실습]채용 공고",
-   "org": "서울특별시교육청 서울여자상업고등학교",
-   "posted": "2026-12-09",
-   "deadline": "2026-12-18",
-   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401778",
-   "tag": "교육실무사",
-   "region": "서울",
-   "first_seen": "2026-12-09",
-   "closed": true
-  },
-  "korea_kr:401758": {
-   "source": "korea_kr",
-   "source_name": "나라일터(정책브리핑)",
-   "source_id": "401758",
-   "title": "[서울특별시강서양천교육지원청] 2026년 12월 지방공무원[행정·시설관리] 대체 인력풀 모집 공고",
-   "org": "서울특별시교육청 서울특별시강서양천교육지원청",
-   "posted": "2026-12-08",
-   "deadline": "2026-12-18",
-   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401758",
-   "tag": "행정·시설 대체직",
-   "region": "서울",
-   "first_seen": "2026-12-09",
-   "closed": true
   },
   "work24:K141112612090024": {
    "source": "work24",
@@ -191,21 +149,6 @@
    "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401837",
    "tag": "기타 교육공무직",
    "region": "서울",
-   "first_seen": "2026-12-10",
-   "closed": true
-  },
-  "gbe:1890-1670814": {
-   "source": "gbe",
-   "source_name": "경북교육청 구인게시판",
-   "source_id": "1890-1670814",
-   "title": "2027년도 성창여자고등학교 교육공무직원(사감) 채용 공고",
-   "org": "경상북도교육청 · 안동 · 조혜정",
-   "posted": "2026-12-08",
-   "deadline": "2026-12-18",
-   "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3636&bbsId=1890&nttSn=1670814",
-   "default_tag": "기타 교육공무직",
-   "tag": "기타 교육공무직",
-   "region": "경북",
    "first_seen": "2026-12-10",
    "closed": true
   },
@@ -943,21 +886,6 @@
    "first_seen": "2026-12-20",
    "closed": true
   },
-  "gbe:1890-1672648": {
-   "source": "gbe",
-   "source_name": "경북교육청 구인게시판",
-   "source_id": "1890-1672648",
-   "title": "[긴급] 경상북도교육청 구미도서관 기간제근로자 특수운영직군(청소원) 채용 재공고",
-   "org": "경상북도교육청 · 구미 · 최현지",
-   "posted": "2026-12-16",
-   "deadline": "2026-12-18",
-   "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3636&bbsId=1890&nttSn=1672648",
-   "default_tag": "기타 교육공무직",
-   "tag": "당직·청소·지킴이",
-   "region": "경북",
-   "first_seen": "2026-12-20",
-   "closed": true
-  },
   "gbe:1890-1672592": {
    "source": "gbe",
    "source_name": "경북교육청 구인게시판",
@@ -997,21 +925,6 @@
    "posted": "2026-12-14",
    "deadline": "2026-12-22",
    "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3636&bbsId=1890&nttSn=1672108",
-   "default_tag": "기타 교육공무직",
-   "tag": "기타 교육공무직",
-   "region": "경북",
-   "first_seen": "2026-12-20",
-   "closed": true
-  },
-  "gbe:1890-1671666": {
-   "source": "gbe",
-   "source_name": "경북교육청 구인게시판",
-   "source_id": "1890-1671666",
-   "title": "2027학년도 중등교사 임용시험(2차) 업무보조원 채용 공고",
-   "org": "경상북도교육청 · 안동 · 김주미",
-   "posted": "2026-12-11",
-   "deadline": "2026-12-18",
-   "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3636&bbsId=1890&nttSn=1671666",
    "default_tag": "기타 교육공무직",
    "tag": "기타 교육공무직",
    "region": "경북",
